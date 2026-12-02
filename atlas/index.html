@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas à calques | Géopol</title>
+<meta name="description" content="Un atlas interactif du monde au 1er décembre 2026 : guerres et conflits, détroits et pétrole, BRICS, OTAN, arsenaux nucléaires, budgets militaires, élections. Cliquez sur un pays pour sa fiche.">
+<link rel="canonical" href="https://ouaisfieu.github.io/geopol/atlas/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Géopol">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:title" content="Atlas à calques">
+<meta property="og:description" content="Un atlas interactif du monde au 1er décembre 2026 : guerres et conflits, détroits et pétrole, BRICS, OTAN, arsenaux nucléaires, budgets militaires, élections. Cliquez sur un pays pour sa fiche.">
+<meta property="og:url" content="https://ouaisfieu.github.io/geopol/atlas/">
+<meta property="og:image" content="https://ouaisfieu.github.io/geopol/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E2EAE8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1B23" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/source-serif-4-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>try{var t=localStorage.getItem('geopol-theme');if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script src="../assets/vendor/d3.min.js" defer></script>
+<script src="../assets/vendor/d3-geo-projection.min.js" defer></script>
+<script src="../assets/vendor/topojson-client.min.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/maps.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://ouaisfieu.github.io/geopol/#site", "name": "Géopol", "url": "https://ouaisfieu.github.io/geopol/", "inLanguage": "fr", "description": "Atlas critique de la géopolitique mondiale au 1er décembre 2026, avec un regard belge.", "potentialAction": {"@type": "SearchAction", "target": "https://ouaisfieu.github.io/geopol/recherche/?q={q}", "query-input": "required name=q"}}, {"@type": "WebPage", "headline": "Atlas à calques", "description": "Un atlas interactif du monde au 1er décembre 2026 : guerres et conflits, détroits et pétrole, BRICS, OTAN, arsenaux nucléaires, budgets militaires, élections. Cliquez sur un pays pour sa fiche.", "url": "https://ouaisfieu.github.io/geopol/atlas/", "inLanguage": "fr", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Claude (Anthropic)"}, "isPartOf": {"@id": "https://ouaisfieu.github.io/geopol/#site"}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Géopol", "item": "https://ouaisfieu.github.io/geopol/"}, {"@type": "ListItem", "position": 2, "name": "Atlas", "item": "https://ouaisfieu.github.io/geopol/atlas/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="../" aria-label="Géopol, accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="16" cy="16" rx="6" ry="13.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 12h26.8M2.6 20h26.8" stroke="currentColor" stroke-width="1.4"/><path d="M16 2.5v27" stroke="currentColor" stroke-width="1.4"/><circle cx="20.6" cy="10.4" r="2.6" fill="var(--fire)"/></svg><b>Géopol</b></a>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="../monde/">Le monde</a><a href="../forces/">Forces de fond</a><a href="../belgique/">Belgique</a><a href="../apprendre/">Apprendre</a><a href="../atlas/" aria-current="page">Atlas</a><a href="../agenda/">Agenda</a><a href="../verification/">Vérifier</a></nav>
+<div class="head-tools">
+<form class="search-mini" id="search-mini" action="../recherche/" role="search"><label class="sr-only" for="q-mini">Rechercher dans le site</label><input id="q-mini" name="q" type="search" placeholder="Rechercher" autocomplete="off"></form>
+<button class="icon-btn" id="theme-btn" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+<button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+</div></div></header>
+<main id="contenu" class="wrap"><nav class="crumbs" aria-label="Fil d'Ariane"><ol><li><a href="../">Accueil</a></li><li aria-current="page">Atlas</li></ol></nav><header class="page-head"><h1>Atlas à calques</h1><p class="chapo">Sept calques pour lire le monde de décembre 2026 sous des angles différents. Superposez-les mentalement : c'est aux intersections que naissent les tensions. Cliquez sur un pays pour afficher sa fiche, ou survolez-le pour son nom.</p><span class="stamp">État au 1er décembre 2026, mis à jour le 2 décembre 2026</span></header><div class="wide-body"><div class="layers" role="group" aria-label="Choisir un calque">
+  <button type="button" class="chip" data-layer="conflits" aria-pressed="true">Guerres et conflits</button>
+  <button type="button" class="chip" data-layer="detroits" aria-pressed="false">Détroits et pétrole</button>
+  <button type="button" class="chip" data-layer="otan" aria-pressed="false">OTAN</button>
+  <button type="button" class="chip" data-layer="brics" aria-pressed="false">BRICS</button>
+  <button type="button" class="chip" data-layer="nucleaire" aria-pressed="false">Arsenaux nucléaires</button>
+  <button type="button" class="chip" data-layer="depenses" aria-pressed="false">Budgets militaires</button>
+  <button type="button" class="chip" data-layer="elections" aria-pressed="false">Élections 2026</button>
+</div>
+<p class="prose-w" id="atlas-intro" aria-live="polite"></p>
+<div class="atlas-wrap">
+  <figure class="plate" id="atlas-plate">
+    <div class="plate-inner"><div class="plate-map wide" aria-label="Carte du monde interactive"><noscript><p class="noscript-note">L'atlas nécessite JavaScript. Les mêmes informations figurent dans les chapitres <a href="../monde/">Le monde</a> et <a href="../forces/">Forces de fond</a>.</p></noscript></div></div>
+    <figcaption class="plate-cap">
+      <span id="atlas-caption"><span class="t">Atlas</span></span>
+      <ul class="legend" id="atlas-legend"></ul>
+      <span class="src" id="atlas-src"></span>
+    </figcaption>
+  </figure>
+  <aside class="panel" id="atlas-panel" aria-live="polite">
+    <h2 id="fiche-pays">Fiche pays</h2>
+    <p class="muted">Cliquez sur un pays de la carte pour afficher ce qu'il faut savoir à son sujet en décembre 2026, avec un lien vers le chapitre correspondant.</p>
+  </aside>
+</div>
+<div class="prose-w">
+<h2 id="comment-lire-ces-cartes">Comment lire ces cartes</h2>
+<p>Les calques suivent les conventions de la sémiologie graphique : <b>hachures</b> rouges pour les territoires en guerre, <b>cercles proportionnels</b> pour les flux et les stocks (leur surface est proportionnelle à la valeur), <b>aplats</b> pour l'appartenance à une alliance ou à un groupe. La projection est Equal Earth, qui respecte les surfaces. Le <a href="../apprendre/methode/">module 4 du cours</a> explique ces choix.</p>
+<p>Une carte simplifie toujours. Un pays hachuré n'est pas en guerre sur tout son territoire ; un aplat « membre de l'OTAN » ne dit rien du niveau d'engagement de chacun. Les sources figurent sous chaque calque.</p>
+</div>
+</div></main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<section><h2>Le monde</h2><ul>
+<li><a href="../monde/moyen-orient/">Moyen-Orient et Ormuz</a></li><li><a href="../monde/europe-ukraine/">Europe et Ukraine</a></li>
+<li><a href="../monde/etats-unis/">États-Unis</a></li><li><a href="../monde/indo-pacifique/">Indo-Pacifique</a></li>
+<li><a href="../monde/afrique/">Afrique</a></li><li><a href="../monde/ameriques/">Amériques</a></li></ul></section>
+<section><h2>Forces de fond</h2><ul>
+<li><a href="../forces/energie-detroits/">Énergie et détroits</a></li><li><a href="../forces/nucleaire-armement/">Nucléaire et réarmement</a></li>
+<li><a href="../forces/economie-commerce/">Économie et commerce</a></li><li><a href="../forces/technologie/">Technologie et IA</a></li>
+<li><a href="../forces/climat-sante-migrations/">Climat, santé, migrations</a></li><li><a href="../forces/democratie-elections/">Démocratie et élections</a></li></ul></section>
+<section><h2>Outils</h2><ul>
+<li><a href="../atlas/">Atlas à calques</a></li><li><a href="../chiffres/">Chiffres clés</a></li><li><a href="../agenda/">Agenda des échéances</a></li>
+<li><a href="../chronologie/">Chronologie 2026</a></li><li><a href="../scenarios/">Scénarios 2027</a></li><li><a href="../quiz/">Quiz</a></li><li><a href="../glossaire/">Glossaire</a></li></ul></section>
+<section><h2>Le site</h2><ul>
+<li><a href="../belgique/">La Belgique dans le monde</a></li><li><a href="../apprendre/">Cours d'introduction</a></li>
+<li><a href="../verification/">Ce qui est vérifié</a></li><li><a href="../sources/">Sources</a></li>
+<li><a href="../a-propos/">À propos et méthode</a></li><li><a href="../plan-du-site/">Plan du site</a></li></ul></section>
+</div>
+<p class="foot-note">État du monde arrêté au 1er décembre 2026, mis à jour le 2 décembre 2026. Textes rédigés par Claude (Anthropic) à partir d'un dossier de recherche et de sources publiques, sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>. Fonds de carte Natural Earth via world-atlas. Les chiffres provisoires sont signalés comme tels.</p>
+</div></footer>
+</body></html>

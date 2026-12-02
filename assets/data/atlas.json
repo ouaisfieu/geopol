@@ -1,0 +1,185 @@
+{
+  "layers": {
+    "conflits": {
+      "title": "Guerres et conflits armés, décembre 2026",
+      "intro": "Les hachures serrées signalent les territoires en guerre ouverte, les hachures larges les conflits armés ou insurrections. On hachure le théâtre des combats, pas tout le territoire des belligérants : la Russie, les États-Unis ou les monarchies du Golfe sont parties prenantes sans être des champs de bataille généralisés.",
+      "source": "Sources : UCDP (2026), ICG « 10 conflits à surveiller en 2026 », dossier de recherche du projet. Classement simplifié par l'atlas.",
+      "legend": [["sw-hatch", "Guerre ouverte"], ["sw-hatch2", "Conflit armé, insurrection"], ["sw-land", "Survolez un pays pour sa fiche"]],
+      "cfg": {
+        "hatch": ["UKR", "IRN", "ISR", "LBN", "PSE", "YEM", "SDN", "COD", "MMR"],
+        "hatch2": ["MLI", "BFA", "NER", "SOM", "ETH", "NGA", "HTI", "SYR", "PAK", "AFG"],
+        "notes": {
+          "UKR": "Cinquième année de guerre d'attrition. Kyiv accepte un cessez-le-feu sur la ligne de contact (29 novembre).",
+          "IRN": "Guerre avec les États-Unis et Israël depuis le 28 février ; blocus naval américain ; Ormuz restreint.",
+          "ISR": "Fronts iranien, libanais et gazaoui ; aucun bloc majoritaire après les élections du 27 octobre.",
+          "LBN": "Guerre avec Israël depuis le 2 mars ; plus de 4 300 morts ; frappes quotidiennes malgré un cessez-le-feu de droit.",
+          "PSE": "Cessez-le-feu fragile à Gaza ; Israël contrôle 60 à 70 % du territoire ; force de stabilisation en préparation.",
+          "YEM": "Guerre entre le gouvernement soutenu par Riyad et les Houthis ; attaques en mer Rouge.",
+          "SDN": "Partition de fait entre l'armée et les FSR ; près de 34 millions de personnes ont besoin d'aide.",
+          "COD": "Le M23 tient Goma, Bukavu et Uvira ; épidémie d'Ebola record.",
+          "MMR": "Guerre civile depuis 2021, près de 90 000 morts ; 16,2 millions de personnes ont besoin d'aide.",
+          "MLI": "Blocus du carburant de Bamako par le JNIM ; Africa Corps russe en escorte.",
+          "BFA": "Insurrection djihadiste dans la majeure partie du territoire.",
+          "NER": "Violences djihadistes et isolement diplomatique de la junte.",
+          "SOM": "Conflit avec les Chebab ; tensions autour du Somaliland.",
+          "ETH": "Affrontements au Tigray et en Amhara ; rupture avec l'Érythrée en octobre, risque de guerre autour d'Assab.",
+          "NGA": "Violences djihadistes et criminelles dans le nord ; 629 morts recensés en novembre.",
+          "HTI": "Coalition de gangs Viv Ansanm ; aide internationale très sous-financée.",
+          "SYR": "Stabilisation précaire sous Ahmed al-Charaa ; accord d'intégration avec les FDS.",
+          "PAK": "Affrontements frontaliers avec les talibans depuis le 29 octobre.",
+          "AFG": "Heurts avec le Pakistan autour du TTP.",
+          "ERI": "Mobilisation à la frontière éthiopienne, près de la route d'Assab.",
+          "TWN": "Pressions militaires chinoises ; exercices de débarquement fin novembre.",
+          "VEN": "Après la capture de Maduro, transition encadrée par Washington ; frappes navales antidrogue.",
+          "PRK": "Arsenal estimé entre 60 et 120 ogives ; Kim Jong-un juge le statut nucléaire « irréversible »."
+        }
+      }
+    },
+    "detroits": {
+      "title": "Détroits stratégiques et pétrole maritime",
+      "intro": "Chaque cercle est proportionnel au pétrole qui transitait au premier semestre 2025, avant la guerre. Les cercles carmin en pointillés signalent les passages perturbés en 2026.",
+      "source": "Source : EIA (février 2026), d'après Vortexa ; état des perturbations d'après le dossier de recherche.",
+      "legend": [["sw-dot", "Flux pétrolier 1er sem. 2025 (surface proportionnelle)"], ["sw-ring", "Passage perturbé en 2026"]],
+      "cfg": {
+        "chokeMax": 25, "chokeScale": 0.085,
+        "chokes": [
+          {"name": "Détroit de Malacca", "lon": 101.0, "lat": 2.6, "v": 23.2, "note": "23,2 Mb/j, 29 % du pétrole maritime. Artère vitale de l'Asie de l'Est."},
+          {"name": "Détroit d'Ormuz", "lon": 56.4, "lat": 26.5, "v": 20.9, "hit": true, "note": "20,9 Mb/j avant-guerre. Le 11 novembre, environ 48 % des flux d'avant-guerre selon Kpler."},
+          {"name": "Cap de Bonne-Espérance", "lon": 18.5, "lat": -34.6, "v": 9.1, "note": "9,1 Mb/j : la route de contournement de la mer Rouge."},
+          {"name": "Canal de Suez et oléoduc SUMED", "lon": 32.4, "lat": 30.2, "v": 4.9, "hit": true, "note": "4,9 Mb/j ; trafic encore inférieur de 41 % au niveau d'avant-crise en août 2026."},
+          {"name": "Détroits danois", "lon": 11.0, "lat": 55.6, "v": 4.9, "note": "4,9 Mb/j, gonflés par la réorientation du pétrole russe."},
+          {"name": "Bab el-Mandeb", "lon": 43.4, "lat": 12.6, "v": 4.2, "hit": true, "note": "4,2 Mb/j ; environ 31 navires par jour contre 75 avant novembre 2023."},
+          {"name": "Détroits turcs", "lon": 29.1, "lat": 41.1, "v": 3.7, "note": "3,7 Mb/j entre mer Noire et Méditerranée."},
+          {"name": "Canal de Panama", "lon": -79.7, "lat": 9.1, "v": 2.3, "note": "2,3 Mb/j entre Atlantique et Pacifique."},
+          {"name": "Détroit de Kertch", "lon": 36.5, "lat": 45.3, "v": 0.6, "hit": true, "note": "Pont de Crimée endommagé du 16 au 19 novembre ; trafic ferroviaire suspendu."}
+        ]
+      }
+    },
+    "brics": {
+      "title": "Les BRICS : 11 membres, 10 partenaires",
+      "intro": "Le groupe s'est élargi en 2024 puis à l'Indonésie en 2025. Le sommet de New Delhi (septembre 2026) a gelé tout nouvel élargissement. Le statut de l'Arabie saoudite reste ambigu dans les sources.",
+      "source": "Source : présidence indienne des BRICS 2026, dossier de recherche du projet.",
+      "legend": [["sw-a", "Membre"], ["sw-b", "Pays partenaire"]],
+      "cfg": {
+        "fill": {"BRA": "a", "RUS": "a", "IND": "a", "CHN": "a", "ZAF": "a", "EGY": "a", "ETH": "a", "IRN": "a", "ARE": "a", "SAU": "a", "IDN": "a",
+                 "BLR": "b", "BOL": "b", "CUB": "b", "KAZ": "b", "MYS": "b", "NGA": "b", "THA": "b", "UGA": "b", "UZB": "b", "VNM": "b"},
+        "notes": {"SAU": "Membre selon les listes officielles, adhésion formelle ambiguë.", "IDN": "Membre depuis le 6 janvier 2025, seul membre d'Asie du Sud-Est.", "IND": "Présidence 2026 ; sommet de New Delhi les 12 et 13 septembre.", "THA": "Partenaire, pas membre.", "MYS": "Partenaire, pas membre."}
+      }
+    },
+    "otan": {
+      "title": "Les 32 membres de l'OTAN",
+      "intro": "Après le sommet d'Ankara (juillet 2026), Washington lie sa présence en Europe à l'effort de chaque allié. L'objectif est de 5 % du PIB en 2035 : 3,5 % pour la défense au sens strict et 1,5 % pour la résilience.",
+      "source": "Source : OTAN.",
+      "legend": [["sw-a", "État membre"]],
+      "cfg": {
+        "fill": {"ALB": "a", "BEL": "a", "BGR": "a", "CAN": "a", "HRV": "a", "CZE": "a", "DNK": "a", "EST": "a", "FIN": "a", "FRA": "a", "DEU": "a", "GRC": "a", "HUN": "a", "ISL": "a", "ITA": "a", "LVA": "a", "LTU": "a", "LUX": "a", "MNE": "a", "NLD": "a", "MKD": "a", "NOR": "a", "POL": "a", "PRT": "a", "ROU": "a", "SVK": "a", "SVN": "a", "ESP": "a", "SWE": "a", "TUR": "a", "GBR": "a", "USA": "a", "GRL": "a"},
+        "notes": {"BEL": "Siège de l'OTAN à Bruxelles et du SHAPE à Mons. Effort de 2 % du PIB maintenu jusqu'en 2029.", "ESP": "Rupture commerciale ordonnée par Trump après le refus de Madrid de prêter ses bases contre l'Iran.", "GRL": "Territoire danois revendiqué par Donald Trump ; mission Arctic Sentry.", "TUR": "Hôte du sommet d'Ankara ; pivot entre l'Europe, le Caucase et le Moyen-Orient.", "POL": "Environ 4,5 % du PIB consacrés à la défense en 2025."}
+      }
+    },
+    "nucleaire": {
+      "title": "Arsenaux nucléaires militaires, janvier 2026",
+      "intro": "Surface des cercles proportionnelle aux ogives des stocks militaires. Depuis l'expiration de New START, aucun traité ne plafonne plus les arsenaux russe et américain.",
+      "source": "Source : SIPRI Yearbook 2026. Estimations ; Israël et Corée du Nord très incertains.",
+      "legend": [["sw-bub", "Ogives en stock militaire (surface proportionnelle)"]],
+      "cfg": {
+        "bubbleMax": 4400, "bubbleScale": 0.13,
+        "bubbles": [
+          {"name": "Russie", "lon": 37.6, "lat": 55.75, "v": 4400, "note": "4 400 ogives en stock militaire, dont 1 796 déployées (plus haut depuis 2017)."},
+          {"name": "États-Unis", "lon": -77.0, "lat": 38.9, "v": 3700, "note": "3 700 ogives en stock militaire, dont 1 770 déployées."},
+          {"name": "Chine", "lon": 116.4, "lat": 39.9, "v": 620, "note": "620 ogives, croissance la plus rapide au monde ; 34 déployées."},
+          {"name": "France", "lon": 2.35, "lat": 48.86, "v": 290, "note": "290 ogives, dont 280 déployées."},
+          {"name": "Royaume-Uni", "lon": -1.5, "lat": 52.5, "v": 225, "note": "225 ogives ; plafond relevé à 260."},
+          {"name": "Inde", "lon": 77.2, "lat": 28.6, "v": 190, "note": "190 ogives ; premières patrouilles de sous-marins lanceurs d'engins."},
+          {"name": "Pakistan", "lon": 73.05, "lat": 33.7, "v": 170, "note": "170 ogives, non déployées en temps de paix."},
+          {"name": "Israël", "lon": 35.0, "lat": 31.5, "v": 90, "note": "Environ 90 ogives, sous ambiguïté stratégique."},
+          {"name": "Corée du Nord", "lon": 125.75, "lat": 39.03, "v": 60, "note": "Environ 60 ogives assemblées, matière pour 90."}
+        ]
+      }
+    },
+    "depenses": {
+      "title": "Les huit premiers budgets militaires, 2025",
+      "intro": "Surface des cercles proportionnelle aux dépenses militaires. Le monde a dépensé 2 887 milliards de dollars, 2,5 % du PIB mondial ; l'Europe a augmenté les siennes de 14 % en un an.",
+      "source": "Source : SIPRI, avril 2026.",
+      "legend": [["sw-bub", "Dépenses militaires 2025 (surface proportionnelle)"]],
+      "cfg": {
+        "bubbleMax": 954, "bubbleScale": 0.12,
+        "bubbles": [
+          {"name": "États-Unis", "lon": -77.0, "lat": 38.9, "v": 954, "note": "954 Md$ (3,1 % du PIB)."},
+          {"name": "Chine", "lon": 116.4, "lat": 39.9, "v": 336, "note": "336 Md$ (estimation), 29e année de hausse."},
+          {"name": "Russie", "lon": 37.6, "lat": 55.75, "v": 190, "note": "190 Md$ (estimation), 7,5 % du PIB."},
+          {"name": "Allemagne", "lon": 13.4, "lat": 52.5, "v": 114, "note": "114 Md$, +24 % en un an."},
+          {"name": "Inde", "lon": 77.2, "lat": 28.6, "v": 92.1, "note": "92,1 Md$."},
+          {"name": "Royaume-Uni", "lon": -1.5, "lat": 52.5, "v": 89, "note": "89 Md$."},
+          {"name": "Ukraine", "lon": 30.5, "lat": 50.45, "v": 84.1, "note": "84,1 Md$, 40 % du PIB : le fardeau le plus lourd au monde."},
+          {"name": "Arabie saoudite", "lon": 46.7, "lat": 24.7, "v": 83.2, "note": "83,2 Md$, 6,5 % du PIB."}
+        ]
+      }
+    },
+    "elections": {
+      "title": "Les scrutins qui ont compté en 2026",
+      "intro": "Plusieurs pouvoirs installés de longue date sont tombés par les urnes. Survolez un point pour le résultat.",
+      "source": "Sources : commissions électorales et presse internationale, via le dossier de recherche ; Espagne : décompte provisoire.",
+      "legend": [["sw-pt", "Élection nationale"]],
+      "cfg": {
+        "points": [
+          {"name": "Hongrie", "lon": 19.04, "lat": 47.5, "note": "12 avril : Tisza 141 sièges sur 199, fin de l'ère Orbán."},
+          {"name": "Bangladesh", "lon": 90.4, "lat": 23.8, "note": "12 février : le BNP obtient les deux tiers des sièges."},
+          {"name": "Colombie", "lon": -74.07, "lat": 4.7, "note": "21 juin : Abelardo de la Espriella élu avec 49,66 %."},
+          {"name": "Brésil", "lon": -47.9, "lat": -15.8, "note": "25 octobre : Lula réélu avec 51,79 %."},
+          {"name": "Serbie", "lon": 20.46, "lat": 44.8, "note": "25 octobre : la Liste étudiante gagne 140 sièges sur 250."},
+          {"name": "Israël", "lon": 35.0, "lat": 31.5, "dx": -8, "anchor": "end", "note": "27 octobre : aucun bloc n'atteint 61 sièges."},
+          {"name": "États-Unis", "lon": -77.0, "lat": 38.9, "note": "3 novembre : les démocrates prennent les deux chambres."},
+          {"name": "Arménie", "lon": 44.5, "lat": 40.18, "note": "7 juin : Nikol Pachinian reconduit."},
+          {"name": "Espagne", "lon": -3.7, "lat": 40.4, "dx": -8, "anchor": "end", "note": "29 novembre : PP en tête (132 sièges, provisoire), majorité possible avec Vox."}
+        ]
+      }
+    }
+  },
+  "notes": {
+    "BEL": {"t": "Siège de l'UE et de l'OTAN, dépositaire chez Euroclear de 204 milliards d'euros d'avoirs russes gelés. Gouvernement fédéral en crise budgétaire.", "l": "belgique/"},
+    "UKR": {"t": "Guerre d'attrition dans sa cinquième année. Cessez-le-feu sur la ligne de contact accepté par Kyiv le 29 novembre, sans reconnaissance de l'annexion.", "l": "monde/europe-ukraine/"},
+    "RUS": {"t": "Économie de guerre essoufflée : croissance de 0,8 % sur neuf mois, taux directeur à 14 %. Diplomatiquement réintégrée par la trilatérale de Shenzhen.", "l": "monde/europe-ukraine/"},
+    "IRN": {"t": "En guerre depuis le 28 février, sous blocus naval américain. Rial à 3 millions pour un dollar sur le marché libre.", "l": "monde/moyen-orient/"},
+    "ISR": {"t": "Aucun bloc majoritaire après le 27 octobre ; Gadi Eisenkot a jusqu'au 6 décembre pour former un gouvernement.", "l": "monde/moyen-orient/"},
+    "LBN": {"t": "Guerre avec Israël depuis le 2 mars. Une enquête de l'ONU conclut à des crimes de guerre par transferts forcés.", "l": "monde/moyen-orient/"},
+    "PSE": {"t": "Cessez-le-feu à Gaza depuis octobre 2025, sous très forte tension ; Israël contrôle 60 à 70 % du territoire.", "l": "monde/moyen-orient/"},
+    "YEM": {"t": "Les Houthis frappent l'Arabie saoudite et contrôlent environ 200 km de côte sur la mer Rouge.", "l": "monde/moyen-orient/"},
+    "SAU": {"t": "Plus grande raffinerie frappée par les Houthis fin novembre ; coalition en guerre au Yémen.", "l": "monde/moyen-orient/"},
+    "SYR": {"t": "Stabilisation sécuritaire relative ; accord d'intégration du Nord-Est avec les FDS en février.", "l": "monde/moyen-orient/"},
+    "USA": {"t": "Président affaibli par le raz-de-marée démocrate du 3 novembre ; guerre contre l'Iran ; offensive tarifaire.", "l": "monde/etats-unis/"},
+    "CHN": {"t": "Purge sans précédent de l'armée, croissance de 4,5 %, levier des terres rares, trêve avec Washington jusqu'au 10 janvier.", "l": "monde/indo-pacifique/"},
+    "TWN": {"t": "Croissance de 10,7 % portée par les puces d'IA ; pressions militaires chinoises.", "l": "monde/indo-pacifique/"},
+    "JPN": {"t": "Relations tendues avec Pékin sous Sanae Takaichi ; débat sur la propulsion nucléaire des sous-marins.", "l": "monde/indo-pacifique/"},
+    "KOR": {"t": "Croissance de 3,3 % ; projet de sous-marins à propulsion nucléaire approuvé par Washington.", "l": "monde/indo-pacifique/"},
+    "PRK": {"t": "Statut nucléaire « irréversible », 60 à 120 ogives selon les estimations.", "l": "forces/nucleaire-armement/"},
+    "IND": {"t": "Croissance de 7 %, présidence des BRICS, « équilibrisme » entre Quad, Moscou et Pékin.", "l": "monde/indo-pacifique/"},
+    "PAK": {"t": "Affrontements avec les talibans afghans ; médiateur de la trêve avec l'Iran en avril.", "l": "monde/indo-pacifique/"},
+    "BGD": {"t": "Le BNP de Tarique Rahman au pouvoir depuis février.", "l": "forces/democratie-elections/"},
+    "MMR": {"t": "Guerre civile, près de 90 000 morts depuis 2021.", "l": "monde/indo-pacifique/"},
+    "IDN": {"t": "Membre des BRICS depuis 2025 ; ligne de front des contrôles américains sur les puces.", "l": "monde/indo-pacifique/"},
+    "SDN": {"t": "Partition de fait ; plus de 60 000 civils tués à El Fasher selon l'UCDP.", "l": "monde/afrique/"},
+    "COD": {"t": "M23 à Goma, Bukavu et Uvira ; pire épidémie d'Ebola de son histoire ; accord minier avec Washington.", "l": "monde/afrique/"},
+    "RWA": {"t": "Soutien au M23 selon l'ONU ; relations avec la Belgique rétablies en septembre 2026.", "l": "belgique/"},
+    "MLI": {"t": "Blocus du carburant de Bamako par le JNIM ; Africa Corps cantonné à l'escorte.", "l": "monde/afrique/"},
+    "ETH": {"t": "Rupture avec l'Érythrée en octobre, revendication d'un accès à la mer via Assab.", "l": "monde/afrique/"},
+    "ERI": {"t": "Mobilisation le long de la frontière éthiopienne ; lettre au Conseil de sécurité en octobre.", "l": "monde/afrique/"},
+    "ZAF": {"t": "Exclue du G20 de Miami par l'administration Trump.", "l": "forces/economie-commerce/"},
+    "VEN": {"t": "Maduro capturé le 3 janvier ; présidence intérimaire de Delcy Rodríguez, plan de transition en trois phases.", "l": "monde/ameriques/"},
+    "BRA": {"t": "Lula réélu avec 51,79 %, diplomatie « multi-alignée ».", "l": "monde/ameriques/"},
+    "COL": {"t": "Abelardo de la Espriella, soutenu par Trump, investi le 7 août.", "l": "monde/ameriques/"},
+    "MEX": {"t": "Accord USMCA revu chaque année ; accord intérimaire évoqué au G20.", "l": "monde/ameriques/"},
+    "CUB": {"t": "Étranglement pétrolier américain et crise socio-économique aiguë.", "l": "monde/ameriques/"},
+    "HTI": {"t": "Gangs Viv Ansanm ; aide internationale financée à 12 % pour l'UNFPA.", "l": "monde/ameriques/"},
+    "HUN": {"t": "Péter Magyar Premier ministre depuis le 9 mai ; prudent sur l'Ukraine, hostile au pacte migratoire.", "l": "monde/europe-ukraine/"},
+    "SRB": {"t": "La Liste étudiante a gagné les législatives ; gouvernement à former avant le 15 février 2027.", "l": "monde/europe-ukraine/"},
+    "ESP": {"t": "Législatives anticipées du 29 novembre : le PP en tête, majorité possible avec Vox.", "l": "monde/europe-ukraine/"},
+    "GBR": {"t": "Andy Burnham Premier ministre depuis le 20 juillet.", "l": "monde/europe-ukraine/"},
+    "FRA": {"t": "Croissance de 0,4 % ; présidentielle les 18 avril et 2 mai 2027.", "l": "monde/europe-ukraine/"},
+    "DEU": {"t": "Budget militaire de 114 milliards de dollars, +24 % en un an.", "l": "monde/europe-ukraine/"},
+    "POL": {"t": "Près de 4,5 % du PIB pour la défense ; l'une des plus fortes hausses de dette de l'UE.", "l": "monde/europe-ukraine/"},
+    "ARM": {"t": "Pachinian réélu ; corridor TRIPP avec Washington ; pression russe.", "l": "monde/europe-ukraine/"},
+    "TUR": {"t": "Hôte de l'OTAN et de la COP31 ; pivot entre Europe, Caucase et Sahel.", "l": "monde/europe-ukraine/"},
+    "GRL": {"t": "Revendiqué par Donald Trump ; enjeu arctique et monnaie d'échange transatlantique.", "l": "monde/europe-ukraine/"},
+    "NLD": {"t": "Partenaire naval intégré de la Belgique (BeNeSam) ; signataire de la relance du prêt de réparation.", "l": "belgique/"}
+  }
+}

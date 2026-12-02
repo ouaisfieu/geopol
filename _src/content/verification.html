@@ -1,0 +1,36 @@
+---
+{
+  "title": "Ce qui est vérifié, et ce qui ne l'est pas",
+  "short": "Vérification",
+  "section": "outils",
+  "layout": "wide",
+  "scripts": ["tools"],
+  "description": "Le registre de vérification du site : les affirmations du dossier de recherche confirmées, nuancées, corrigées ou non vérifiées par la contre-expertise, et les mises à jour du 2 décembre 2026.",
+  "dek": "Ce site s'appuie sur un dossier de recherche qui a fait l'objet d'une contre-expertise au 1er décembre 2026, puis d'une mise à jour le 2 décembre. Voici le registre : ce qui tient, ce qui a été nuancé ou corrigé, et ce qui reste à vérifier."
+}
+---
+<div class="prose-w">
+<p>Dans tout le site, une pastille suit les chiffres et faits importants. Elle indique leur statut :</p>
+<ul>
+  <li><span class="st st-ok">✓ Confirmé</span> par au moins une source primaire ou plusieurs sources concordantes ;</li>
+  <li><span class="st st-nu">≈ Nuancé</span> : exact, mais à préciser (date, périmètre, statut juridique) ;</li>
+  <li><span class="st st-ko">✕ Corrigé</span> : le chiffre initial était faux, la valeur corrigée est donnée ;</li>
+  <li><span class="st st-nv">? Non vérifié</span> : plausible, mais non recoupé ; à traiter comme provisoire ;</li>
+  <li><span class="st st-new">◆ Mis à jour le 2 déc.</span> : fait nouveau, postérieur au dossier initial.</li>
+</ul>
+</div>
+<!--include:ledger-->
+<div class="toolbar" data-filter-group="fc" role="group" aria-label="Filtrer par statut">
+  <button type="button" class="chip" data-v="all" aria-pressed="true">Tout</button>
+  <button type="button" class="chip" data-v="ok" aria-pressed="false">Confirmé</button>
+  <button type="button" class="chip" data-v="nu" aria-pressed="false">Nuancé</button>
+  <button type="button" class="chip" data-v="ko" aria-pressed="false">Corrigé</button>
+  <button type="button" class="chip" data-v="nv" aria-pressed="false">Non vérifié</button>
+  <button type="button" class="chip" data-v="new" aria-pressed="false">Mis à jour</button>
+</div>
+<!--include:factcheck-->
+<div class="prose-w">
+<h2>Les limites de cette vérification</h2>
+<p>Une partie des sources sont des relais (agrégateurs, sites spécialisés) de sources primaires comme l'AIE, le FMI, l'UCDP, Reuters ou AP ; les chiffres concordants entre plusieurs relais ont été retenus. Les revendications des belligérants, sur les mines d'Ormuz ou les pertes au combat, ne sont pas corroborées de manière indépendante. Les estimations de pertes en Ukraine reposent sur des méthodes hétérogènes et ne doivent pas être comparées sans précaution.</p>
+<p>Vous avez repéré une erreur ? Signalez-la sur le <a href="https://github.com/ouaisfieu/geopol/issues">dépôt du projet</a>.</p>
+</div>

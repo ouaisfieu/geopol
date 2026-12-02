@@ -1,0 +1,88 @@
+---
+{
+  "title": "Énergie et détroits : le choc d'Ormuz",
+  "short": "Énergie et détroits",
+  "section": "forces",
+  "description": "Le choc pétrolier de 2026 selon l'AIE, les huit détroits qui portent le pétrole mondial, la crise de la mer Rouge, les minerais critiques et l'accélération paradoxale de la transition.",
+  "dek": "La géographie physique reste un destin économique : huit passages étroits voient transiter l'essentiel du pétrole maritime. En 2026, trois d'entre eux sont perturbés en même temps, et l'Agence internationale de l'énergie parle du pire choc d'approvisionnement de l'histoire.",
+  "scripts": ["maps"],
+  "figs": [
+    {"v": "2,8 Md", "l": "barils de pétrole perdus à fin octobre 2026, au-delà des chocs des années 1970", "st": "ok"},
+    {"v": "16,1 Mb/j", "l": "chute de l'offre mondiale de pétrole au pic de la crise", "st": "ok"},
+    {"v": "400 Mb", "l": "libérés des stocks d'urgence, un record", "st": "ok"},
+    {"v": "≈ 95 $", "l": "prix du Brent fin novembre, après un plus bas à 89 $ le 24", "st": "nu"}
+  ],
+  "plate": {
+    "title": "Les goulets d'étranglement du pétrole mondial",
+    "alt": "Carte du monde avec huit détroits en cercles proportionnels au pétrole transporté, dont Ormuz, Bab el-Mandeb et Suez marqués comme perturbés.",
+    "cls": "wide",
+    "legend": [["sw-dot", "Pétrole transporté, 1er sem. 2025 (surface proportionnelle)"], ["sw-ring", "Perturbé en 2026"]],
+    "src": "Source : EIA (février 2026), d'après Vortexa. Équivalent Equal Earth.",
+    "cfg": {
+      "res": "110m", "extent": [[-130, -50], [150, 66]], "grat": [20, 20],
+      "chokeMax": 25, "chokeScale": 0.09,
+      "chokes": [
+        {"name": "Malacca", "lon": 101.0, "lat": 2.6, "v": 23.2, "note": "23,2 Mb/j, 29 % du pétrole maritime ; 9,2 milliards de pieds cubes de GNL par jour."},
+        {"name": "Ormuz", "lon": 56.4, "lat": 26.5, "v": 20.9, "hit": true, "note": "20,9 Mb/j avant-guerre, plus d'un cinquième du GNL mondial et 84 % du brut vers l'Asie."},
+        {"name": "Cap de Bonne-Espérance", "lon": 18.5, "lat": -34.6, "v": 9.1, "note": "9,1 Mb/j contre 6,2 en 2023 : le contournement de la mer Rouge."},
+        {"name": "Suez et SUMED", "lon": 32.4, "lat": 30.2, "v": 4.9, "hit": true, "note": "4,9 Mb/j contre 8,8 en 2023."},
+        {"name": "Détroits danois", "lon": 11.0, "lat": 55.6, "v": 4.9, "note": "+60 % depuis 2021 avec la réorientation du pétrole russe."},
+        {"name": "Bab el-Mandeb", "lon": 43.4, "lat": 12.6, "v": 4.2, "hit": true, "note": "4,2 Mb/j contre 9,3 en 2023 ; plus aucun méthanier en 2024 et 2025."},
+        {"name": "Détroits turcs", "lon": 29.1, "lat": 41.1, "v": 3.7, "note": "3,7 Mb/j, à 60 % du brut."},
+        {"name": "Panama", "lon": -79.7, "lat": 9.1, "v": 2.3, "note": "2,3 Mb/j."}
+      ],
+      "points": [
+        {"name": "Anvers-Bruges", "lon": 4.4, "lat": 51.25, "kind": "sq", "dx": -7, "anchor": "end", "note": "Premier port d'Europe pour la chimie ; trafic en baisse de 4,1 % en 2025."}
+      ]
+    }
+  },
+  "sources": [
+    ["AIE, World Energy Outlook 2026", "https://www.iea.org/reports/world-energy-outlook-2026"],
+    ["AIE, Global Critical Minerals Outlook 2026, résumé", "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"],
+    ["EIA, World Oil Transit Chokepoints", "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"],
+    ["Africa Center for Strategic Studies, l'emprise houthie sur la mer Rouge", "https://africacenter.org/spotlight/2026-houthi-red-sea-threats/"],
+    ["Lloyd's List Intelligence, Red Sea Brief (29 octobre 2026)", "https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---29-october-2026"],
+    ["WRI, quatre enseignements du World Energy Outlook 2026", "https://www.wri.org/insights/energy-crisis-accelerating-clean-energy-transition-4-takeaways-ieas-world-energy-outlook"]
+  ]
+}
+---
+<div class="essentiel">
+  <h2>L'essentiel</h2>
+  <ul>
+    <li>L'AIE chiffre à 2,8 milliards de barils et 60 milliards de m³ de gaz les pertes du Golfe à fin octobre : un choc plus grave que ceux des années 1970.</li>
+    <li>Le prix du pétrole ne dit pas toute la crise : le marché anticipe un surplus et intègre une fermeture « normalisée » d'Ormuz, contournée par des oléoducs et des transbordements.</li>
+    <li>La mer Rouge reste désertée par une partie du commerce, ce qui coûte cher à l'Égypte et à l'Afrique.</li>
+    <li>Le choc accélère le solaire, les batteries et les véhicules électriques chez les importateurs, mais la transition dépend de minerais raffinés à 72 % par un seul pays.</li>
+  </ul>
+</div>
+
+<h2>Le pire choc pétrolier de l'histoire</h2>
+<p>Dans son <em>World Energy Outlook</em> publié le 19 novembre, l'Agence internationale de l'énergie dresse un bilan sans précédent [[ok]]. À fin octobre, la perturbation d'Ormuz a privé le monde de 2,8 milliards de barils de pétrole et de 60 milliards de mètres cubes de gaz. Au pic, l'offre mondiale a chuté de 16,1 millions de barils par jour. Les pays de l'AIE ont libéré 400 millions de barils de stocks d'urgence, un record.</p>
+<p>Pourtant, le Brent a perdu environ 20 % en novembre avant de rebondir vers 95-96 dollars en fin de mois [[nu]]. Le pic d'octobre approchait 105 dollars. Ce décalage s'explique : le marché anticipe un surplus pour 2027, la demande mondiale recule, et les flux se sont réorganisés. Le trafic visible par satellite à Ormuz n'atteint que 9 % de l'avant-guerre, mais environ 48 % du pétrole passe encore, notamment par transbordements de navire à navire dans le golfe d'Oman et par les oléoducs saoudien et émirien. Environ 7 millions de barils par jour de capacité de contournement sont en construction ou à l'étude.</p>
+<!--chart:hormuz-->
+<p>À plus long terme, l'AIE prévient que si le risque persiste, les flux par Ormuz pourraient tomber de 20 millions de barils par jour avant la crise à 8,5 en 2030, puis moins de 2 en 2035, à mesure que les contournements se généralisent. Le FMI, lui, suppose dans ses prévisions une réouverture d'Ormuz en mars 2027. Le détail militaire est au chapitre <a href="{root}monde/moyen-orient/">Moyen-Orient</a>.</p>
+
+<h2>Huit détroits pour un monde</h2>
+<p>Au premier semestre 2025, 79,8 millions de barils par jour transitaient par la mer, sur une offre mondiale de 104,4. Une part majeure de ces flux emprunte huit passages étroits. En 2026, trois sont perturbés en même temps : Ormuz, Bab el-Mandeb et Suez.</p>
+<!--chart:chokepoints-->
+<h3>La mer Rouge, désertée</h3>
+<p>Les Houthis yéménites, alignés sur l'Iran, ont mené environ 530 attaques contre la navigation entre novembre 2023 et fin 2025, avec en moyenne deux drones pour un missile. Le trafic quotidien à Bab el-Mandeb est tombé d'environ 75 navires à 31 entre janvier 2024 et mai 2026. Le détour par le cap de Bonne-Espérance allonge les traversées de 10 à 14 jours. L'Égypte aurait perdu 30 à 40 % de ses recettes du canal de Suez ; treize pays africains, qui importent 98 % de leurs produits pétroliers raffinés, y perdent plus de 1 % de PIB.</p>
+<p>À l'automne 2026, certains porte-conteneurs reviennent (1 195 transits à Suez entre le 28 septembre et le 25 octobre), mais le trafic reste inférieur de 41 % au niveau d'avant-crise. En octobre, environ la moitié des porte-conteneurs traversaient le sud de la mer Rouge balise AIS coupée. L'UE a prolongé son opération navale <em>Aspides</em> jusqu'en février 2027, et quatorze États riverains et partenaires ont formé en juillet une alliance de défense maritime.</p>
+
+<h2>Les minerais critiques, nouvel Ormuz</h2>
+<p>Selon l'AIE, la part du premier pays raffineur de minerais critiques a atteint 72 % en 2025, et la Chine produit 94 % des aimants permanents frittés aux terres rares. Un arrêt complet des exportations chinoises de terres rares exposerait quelque 6 500 milliards de dollars de production industrielle hors de Chine ; un blocage du graphite pour batteries, plus de 300 milliards par an. En 2026, les prix européens du gallium et des terres rares lourdes atteignent environ cinq fois les prix intérieurs chinois. Le prix du tungstène a sextuplé.</p>
+<p>Les effets se propagent par des chemins inattendus. La coupure du trafic de soufre par Ormuz, combinée aux restrictions chinoises sur l'acide sulfurique en mai 2026, a fait flamber un intrant indispensable aux engrais et au raffinage du cuivre, du lithium et du cobalt, alors que l'investissement minier avait reculé de 9 % en 2025 (−40 % dans le lithium). La géoéconomie de ces métaux est détaillée au chapitre <a href="{root}forces/economie-commerce/">Économie et commerce</a> ; la réponse belge, avec le recyclage d'Umicore, au chapitre <a href="{root}belgique/">Belgique</a>.</p>
+
+<h2>Une transition accélérée par la crise</h2>
+<p>Paradoxe de 2026 : le choc pétrolier accélère le déploiement du solaire, des batteries et des véhicules électriques dans les pays importateurs, et pousse à prolonger les centrales nucléaires existantes. La Belgique a ainsi prolongé Doel 4 et Tihange 3 jusqu'en 2035, et le Royaume-Uni la centrale de Sizewell B jusqu'en 2055. Mais les politiques actuelles ne porteraient l'électricité qu'à 29 % de la consommation finale en 2035, la moitié du chemin vers l'objectif « 35x35 » soutenu à la COP31 par 75 pays. Et la demande électrique des centres de données d'IA devrait doubler pour atteindre 1 000 TWh en 2030.</p>
+
+<h2>Lecture géopolitique</h2>
+<p>Les détroits illustrent une loi que la géopolitique répète depuis Mahan : la valeur d'un espace dépend des techniques et des flux, pas de la seule géographie. Ormuz est stratégique parce que le monde brûle du pétrole du Golfe ; un monde électrifié le rendrait secondaire. Mais la transition déplace la dépendance vers d'autres goulets, ceux du raffinage des métaux, où la Chine occupe la position qu'avait le Golfe. Le <a href="{root}apprendre/cas/">cas d'étude sur les détroits</a> reprend ce raisonnement.</p>
+
+<h2>À surveiller</h2>
+<div class="watch"><dl>
+  <dt>En continu</dt><dd>L'écart entre le trafic AIS et les flux réels à Ormuz, signe de la structuration des contournements.</dd>
+  <dt>Hiver</dt><dd>Attaques houthies contre les installations saoudiennes : un second front énergétique en mer Rouge.</dd>
+  <dt>10 janvier 2027</dt><dd>Fin de la suspension des contrôles chinois sur cinq terres rares.</dd>
+  <dt>Février 2027</dt><dd>Fin du mandat de l'opération européenne Aspides.</dd>
+</dl></div>

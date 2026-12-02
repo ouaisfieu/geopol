@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Géopol, atlas critique du monde au 1er décembre 2026</title>
+<meta name="description" content="Atlas critique de la géopolitique mondiale au 1er décembre 2026 : guerres, détroits, puissances, Europe et Belgique, avec un cours d&#x27;introduction et des chiffres vérifiés.">
+<link rel="canonical" href="https://ouaisfieu.github.io/geopol/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Géopol">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:title" content="L&#x27;état du monde au 1er décembre 2026">
+<meta property="og:description" content="Atlas critique de la géopolitique mondiale au 1er décembre 2026 : guerres, détroits, puissances, Europe et Belgique, avec un cours d&#x27;introduction et des chiffres vérifiés.">
+<meta property="og:url" content="https://ouaisfieu.github.io/geopol/">
+<meta property="og:image" content="https://ouaisfieu.github.io/geopol/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E2EAE8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1B23" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/source-serif-4-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/css/site.css">
+<script>try{var t=localStorage.getItem('geopol-theme');if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script src="./assets/vendor/d3.min.js" defer></script>
+<script src="./assets/vendor/d3-geo-projection.min.js" defer></script>
+<script src="./assets/vendor/topojson-client.min.js" defer></script>
+<script src="./assets/js/site.js" defer></script>
+<script src="./assets/js/maps.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://ouaisfieu.github.io/geopol/#site", "name": "Géopol", "url": "https://ouaisfieu.github.io/geopol/", "inLanguage": "fr", "description": "Atlas critique de la géopolitique mondiale au 1er décembre 2026, avec un regard belge.", "potentialAction": {"@type": "SearchAction", "target": "https://ouaisfieu.github.io/geopol/recherche/?q={q}", "query-input": "required name=q"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="./" aria-label="Géopol, accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="16" cy="16" rx="6" ry="13.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 12h26.8M2.6 20h26.8" stroke="currentColor" stroke-width="1.4"/><path d="M16 2.5v27" stroke="currentColor" stroke-width="1.4"/><circle cx="20.6" cy="10.4" r="2.6" fill="var(--fire)"/></svg><b>Géopol</b></a>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="./monde/">Le monde</a><a href="./forces/">Forces de fond</a><a href="./belgique/">Belgique</a><a href="./apprendre/">Apprendre</a><a href="./atlas/">Atlas</a><a href="./agenda/">Agenda</a><a href="./verification/">Vérifier</a></nav>
+<div class="head-tools">
+<form class="search-mini" id="search-mini" action="./recherche/" role="search"><label class="sr-only" for="q-mini">Rechercher dans le site</label><input id="q-mini" name="q" type="search" placeholder="Rechercher" autocomplete="off"></form>
+<button class="icon-btn" id="theme-btn" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+<button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+</div></div></header>
+<main id="contenu"><section class="hero wrap">
+  <div class="hero-grid">
+    <h1>L'état du monde<span class="d">au 1er décembre 2026</span></h1>
+    <div>
+      <p class="chapo">Une guerre qui étrangle le détroit d'Ormuz, une Amérique désavouée dans les urnes, une Europe qui se réarme à crédit et une Belgique au centre de la bataille financière contre Moscou. Cet atlas cartographie l'année 2026, distingue ce qui est vérifié de ce qui ne l'est pas, et donne des outils pour penser le monde par soi-même.</p>
+      <span class="stamp">Mis à jour le 2 décembre 2026</span>
+    </div>
+  </div>
+
+  <figure class="plate" id="hero-plate">
+    <div class="plate-inner"><div class="plate-map wide" aria-label="Carte du monde"><noscript><p class="noscript-note">Activez JavaScript pour afficher la carte animée. La même information figure dans l'atlas et les chapitres.</p></noscript></div></div>
+    <div class="proj-bar">
+      <div class="seg" role="group" aria-label="Choisir une projection">
+        <button type="button" data-proj="merc" aria-pressed="true">Mercator</button>
+        <button type="button" data-proj="gp" aria-pressed="false">Gall-Peters</button>
+        <button type="button" data-proj="ee" aria-pressed="false">Equal Earth</button>
+        <button type="button" data-proj="globe" aria-pressed="false">Globe</button>
+      </div>
+      <p class="proj-note" id="proj-note" aria-live="polite">Toute carte déforme le globe. Changez de projection pour voir comment.</p>
+    </div>
+    <figcaption class="plate-cap">
+      <span class="t">Guerres et goulets d'étranglement, décembre 2026</span>
+      <ul class="legend">
+        <li><span class="sw sw-hatch"></span>Guerre ouverte</li>
+        <li><span class="sw sw-hatch2"></span>Conflit armé, insurrection</li>
+        <li><span class="sw sw-dot"></span>Pétrole par détroit, 1er sem. 2025</li>
+        <li><span class="sw sw-ring"></span>Détroit perturbé en 2026</li>
+      </ul>
+      <span class="src">Sources : UCDP, ICG, EIA, dossier de recherche du projet. Survolez un pays ou un détroit pour sa fiche ; l'<a href="./atlas/">atlas à calques</a> propose d'autres lectures.</span>
+    </figcaption>
+    <script type="application/json">{
+      "hatch": ["UKR", "IRN", "ISR", "LBN", "PSE", "YEM", "SDN", "COD", "MMR"],
+      "hatch2": ["MLI", "BFA", "NER", "SOM", "ETH", "NGA", "HTI", "SYR", "PAK", "AFG"],
+      "chokes": [
+        {"name": "Détroit de Malacca", "lon": 101.0, "lat": 2.6, "v": 23.2, "note": "23,2 Mb/j avant 2026, artère de l'Asie de l'Est."},
+        {"name": "Détroit d'Ormuz", "lon": 56.4, "lat": 26.5, "v": 20.9, "hit": true, "note": "Environ la moitié des flux d'avant-guerre en novembre 2026."},
+        {"name": "Cap de Bonne-Espérance", "lon": 18.5, "lat": -34.6, "v": 9.1, "note": "Route de contournement de la mer Rouge."},
+        {"name": "Suez et SUMED", "lon": 32.4, "lat": 30.2, "v": 4.9, "hit": true, "note": "Trafic encore inférieur de 41 % au niveau d'avant-crise en août."},
+        {"name": "Détroits danois", "lon": 11.0, "lat": 55.6, "v": 4.9, "note": "Débouché du pétrole russe de la Baltique."},
+        {"name": "Bab el-Mandeb", "lon": 43.4, "lat": 12.6, "v": 4.2, "hit": true, "note": "Attaques houthies et piraterie : 31 navires par jour contre 75."},
+        {"name": "Détroits turcs", "lon": 29.1, "lat": 41.1, "v": 3.7, "note": "Entre mer Noire et Méditerranée."},
+        {"name": "Canal de Panama", "lon": -79.7, "lat": 9.1, "v": 2.3, "note": "Passage interocéanique."}
+      ],
+      "notes": {
+        "UKR": "Cinquième année de guerre ; Kyiv accepte un cessez-le-feu sur la ligne de contact.",
+        "IRN": "En guerre depuis le 28 février, sous blocus naval américain.",
+        "ISR": "Fronts iranien, libanais et gazaoui ; gouvernement introuvable.",
+        "LBN": "Guerre avec Israël depuis le 2 mars.",
+        "PSE": "Cessez-le-feu fragile à Gaza.",
+        "YEM": "Guerre civile et attaques en mer Rouge.",
+        "SDN": "Partition de fait, catastrophe humanitaire.",
+        "COD": "M23 à l'est, Ebola record.",
+        "MMR": "Guerre civile depuis 2021.",
+        "BEL": "Siège de l'UE et de l'OTAN ; Euroclear détient 204 Md€ d'avoirs russes gelés."
+      }
+    }</script>
+  </figure>
+</section>
+
+<section class="band wrap">
+  <h2 id="les-lignes-de-force-de-l-annee">Les lignes de force de l'année</h2>
+  <div class="forces">
+    <div class="force">
+      <h3>Ormuz commande le reste</h3>
+      <p>La guerre lancée le 28 février contre l'Iran a provoqué ce que l'Agence internationale de l'énergie décrit comme le pire choc d'approvisionnement de l'histoire. L'inflation mondiale remonte à 4,7 % et a pesé lourd dans le vote américain.</p>
+      <a class="more" href="./forces/energie-detroits/">Énergie et détroits</a>
+    </div>
+    <div class="force">
+      <h3>Washington, désavoué mais décisif</h3>
+      <p>Les démocrates prendront le 3 janvier le contrôle du Congrès et du budget de la guerre. Le président garde le veto, les sanctions et les droits de douane. Premier test le 11 décembre.</p>
+      <a class="more" href="./monde/etats-unis/">États-Unis</a>
+    </div>
+    <div class="force">
+      <h3>L'Ukraine entre gel et compromis</h3>
+      <p>Kyiv accepte un cessez-le-feu sur la ligne de front sans reconnaître l'annexion. Moscou choisit ses interlocuteurs européens, et les pourparlers d'Abou Dhabi n'ont produit qu'un échange de prisonniers.</p>
+      <a class="more" href="./monde/europe-ukraine/">Europe et Ukraine</a>
+    </div>
+    <div class="force">
+      <h3>La Chine achète du temps</h3>
+      <p>Purge sans précédent de son armée, trêve commerciale jusqu'au 10 janvier, terres rares contre puces d'IA. Le sommet de Shenzhen a stabilisé la relation sino-américaine sans rien régler.</p>
+      <a class="more" href="./monde/indo-pacifique/">Indo-Pacifique</a>
+    </div>
+    <div class="force">
+      <h3>L'Europe se réarme à crédit</h3>
+      <p>Les budgets de défense européens passent de 218 milliards d'euros en 2021 à 454 milliards prévus en 2026. Washington lie sa présence à l'effort de chaque allié, au moment où les urnes rebattent les cartes de Budapest à Madrid.</p>
+      <a class="more" href="./forces/nucleaire-armement/">Nucléaire et réarmement</a>
+    </div>
+    <div class="force">
+      <h3>Le Sud paie l'addition</h3>
+      <p>Soudan, est de la RDC, Sahel, Corne de l'Afrique : les crises s'aggravent pendant que l'aide s'effondre. Le HCR n'a reçu qu'environ un tiers de ce qu'il demandait pour 2026.</p>
+      <a class="more" href="./monde/afrique/">Afrique</a>
+    </div>
+    <div class="force">
+      <h3>Les règles s'effacent</h3>
+      <p>Plus de traité nucléaire russo-américain, une COP31 sans accord, un traité sur les pandémies bloqué : 74 % de l'humanité vit désormais en autocratie selon V-Dem.</p>
+      <a class="more" href="./forces/democratie-elections/">Démocratie et élections</a>
+    </div>
+    <div class="force">
+      <h3>Vu de Bruxelles</h3>
+      <p>La Belgique est exposée sur trois fronts : les avoirs russes chez Euroclear, les droits de douane américains qui visent Anvers, et le prix de l'énergie. Le tout au moment où son gouvernement fédéral risque de tomber sur le budget.</p>
+      <a class="more" href="./belgique/">La Belgique dans le monde</a>
+    </div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <h2 id="les-prochaines-echeances">Les prochaines échéances</h2>
+  <ol class="deadlines"><li><span class="date">3 déc. 2026</span><span class="what"><b>Belgique : réunion de la dernière chance sur le budget</b><span>Bart De Wever réunit vice-Premiers et présidents de parti à 11 h avec une proposition présentée comme « à prendre ou à laisser ». Vooruit a accepté d&#x27;y venir.</span></span><span class="cd" data-countdown="2026-12-03"></span></li><li><span class="date">6 déc. 2026</span><span class="what"><b>Israël : fin du mandat de Gadi Eisenkot</b><span>28 jours pour former un gouvernement, prolongeables de 14 jours (jusqu&#x27;au 20 décembre). À défaut, retour possible aux urnes au printemps.</span></span><span class="cd" data-countdown="2026-12-06"></span></li><li><span class="date">11 déc. 2026</span><span class="what"><b>États-Unis : fin du financement fédéral provisoire</b><span>Shutdown possible dès le 12. Une partie des démocrates veut conditionner les crédits à la fin de la guerre contre l&#x27;Iran.</span></span><span class="cd" data-countdown="2026-12-11"></span></li><li><span class="date">12 déc. 2026</span><span class="what"><b>Louisiane : seconds tours pour deux sièges de la Chambre</b><span>Derniers sièges à attribuer, avec un recomptage au Minnesota.</span></span><span class="cd" data-countdown="2026-12-12"></span></li><li><span class="date">13 déc. 2026</span><span class="what"><b>Serbie : congrès extraordinaire du SNS</b><span>Le parti battu le 25 octobre doit proposer Aleksandar Vučić à sa tête.</span></span><span class="cd" data-countdown="2026-12-13"></span></li><li><span class="date">14-15 déc. 2026</span><span class="what"><b>Sommet du G20 à Miami</b><span>Agenda de dérégulation et d&#x27;« abondance énergétique » ; l&#x27;Afrique du Sud est exclue.</span></span><span class="cd" data-countdown="2026-12-14"></span></li><li><span class="date">18 déc. 2026</span><span class="what"><b>Russie : réunion de la Banque centrale</b><span>Taux directeur à 14 %, inflation à 7,2 % sur un an, déficit budgétaire au-delà du plan.</span></span><span class="cd" data-countdown="2026-12-18"></span></li></ol>
+  <p style="margin-top:1rem"><a href="./agenda/">Voir tout l'agenda jusqu'en juillet 2027</a></p>
+</section>
+
+<section class="band wrap">
+  <h2 id="entrer-dans-l-atlas">Entrer dans l'atlas</h2>
+  <div class="doors">
+    <div class="door">
+      <h3><a href="./monde/">Le monde, région par région</a></h3>
+      <p>Six chapitres cartographiés : ce qui s'est passé, qui pèse, ce qu'il faut surveiller.</p>
+      <ul>
+        <li><a href="./monde/moyen-orient/">Moyen-Orient et Ormuz</a></li>
+        <li><a href="./monde/europe-ukraine/">Europe et Ukraine</a></li>
+        <li><a href="./monde/etats-unis/">États-Unis</a></li>
+        <li><a href="./monde/indo-pacifique/">Indo-Pacifique</a></li>
+        <li><a href="./monde/afrique/">Afrique</a></li>
+        <li><a href="./monde/ameriques/">Amériques</a></li>
+      </ul>
+    </div>
+    <div class="door">
+      <h3><a href="./forces/">Les forces de fond</a></h3>
+      <p>Ce qui traverse toutes les régions : énergie, armes, argent, technologie, climat, démocratie.</p>
+      <ul>
+        <li><a href="./forces/energie-detroits/">Énergie et détroits</a></li>
+        <li><a href="./forces/nucleaire-armement/">Nucléaire et réarmement</a></li>
+        <li><a href="./forces/economie-commerce/">Économie et commerce</a></li>
+        <li><a href="./forces/technologie/">Technologie et IA</a></li>
+        <li><a href="./forces/climat-sante-migrations/">Climat, santé, migrations</a></li>
+        <li><a href="./forces/democratie-elections/">Démocratie et élections</a></li>
+      </ul>
+    </div>
+    <div class="door">
+      <h3><a href="./belgique/">La Belgique dans la tourmente</a></h3>
+      <p>Un petit pays qui abrite l'UE, l'OTAN, Euroclear et l'un des premiers ports d'Europe, et dont le gouvernement vacille.</p>
+      <ul>
+        <li><a href="./belgique/">La Belgique dans le monde</a></li>
+        <li><a href="./belgique/politique/">Politique et budget</a></li>
+      </ul>
+    </div>
+    <div class="door">
+      <h3><a href="./apprendre/">Apprendre la géopolitique</a></h3>
+      <p>Un cours en sept modules, des théories classiques à la lecture critique des cartes, illustré par l'actualité.</p>
+      <ul>
+        <li><a href="./apprendre/theories/">Heartland et Rimland</a></li>
+        <li><a href="./apprendre/methode/">Lire une carte sans se faire avoir</a></li>
+        <li><a href="./apprendre/biais/">Les biais à déjouer</a></li>
+        <li><a href="./quiz/">Tester ses connaissances</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <h2 id="ce-que-nous-savons-et-ce-que-nous-ne-savons-pas">Ce que nous savons, et ce que nous ne savons pas</h2>
+  <p style="max-width:62ch">Ce site s'appuie sur un rapport de recherche puis sur sa contre-expertise, complétés le 2 décembre. Chaque affirmation clé porte un statut. Une erreur reconnue vaut mieux qu'un chiffre rond qui circule.</p>
+  <div class="ledger"><div><span class="n">15</span><span class="k"><span class="st st-ok">✓ Confirmé</span></span></div><div><span class="n">7</span><span class="k"><span class="st st-nu">≈ Nuancé</span></span></div><div><span class="n">5</span><span class="k"><span class="st st-ko">✕ Corrigé</span></span></div><div><span class="n">4</span><span class="k"><span class="st st-nv">? Non vérifié</span></span></div><div><span class="n">4</span><span class="k"><span class="st st-new">◆ Mis à jour le 2 déc.</span></span></div></div>
+  <p><a href="./verification/">Consulter le tableau de vérification</a></p>
+</section>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<section><h2>Le monde</h2><ul>
+<li><a href="./monde/moyen-orient/">Moyen-Orient et Ormuz</a></li><li><a href="./monde/europe-ukraine/">Europe et Ukraine</a></li>
+<li><a href="./monde/etats-unis/">États-Unis</a></li><li><a href="./monde/indo-pacifique/">Indo-Pacifique</a></li>
+<li><a href="./monde/afrique/">Afrique</a></li><li><a href="./monde/ameriques/">Amériques</a></li></ul></section>
+<section><h2>Forces de fond</h2><ul>
+<li><a href="./forces/energie-detroits/">Énergie et détroits</a></li><li><a href="./forces/nucleaire-armement/">Nucléaire et réarmement</a></li>
+<li><a href="./forces/economie-commerce/">Économie et commerce</a></li><li><a href="./forces/technologie/">Technologie et IA</a></li>
+<li><a href="./forces/climat-sante-migrations/">Climat, santé, migrations</a></li><li><a href="./forces/democratie-elections/">Démocratie et élections</a></li></ul></section>
+<section><h2>Outils</h2><ul>
+<li><a href="./atlas/">Atlas à calques</a></li><li><a href="./chiffres/">Chiffres clés</a></li><li><a href="./agenda/">Agenda des échéances</a></li>
+<li><a href="./chronologie/">Chronologie 2026</a></li><li><a href="./scenarios/">Scénarios 2027</a></li><li><a href="./quiz/">Quiz</a></li><li><a href="./glossaire/">Glossaire</a></li></ul></section>
+<section><h2>Le site</h2><ul>
+<li><a href="./belgique/">La Belgique dans le monde</a></li><li><a href="./apprendre/">Cours d'introduction</a></li>
+<li><a href="./verification/">Ce qui est vérifié</a></li><li><a href="./sources/">Sources</a></li>
+<li><a href="./a-propos/">À propos et méthode</a></li><li><a href="./plan-du-site/">Plan du site</a></li></ul></section>
+</div>
+<p class="foot-note">État du monde arrêté au 1er décembre 2026, mis à jour le 2 décembre 2026. Textes rédigés par Claude (Anthropic) à partir d'un dossier de recherche et de sources publiques, sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>. Fonds de carte Natural Earth via world-atlas. Les chiffres provisoires sont signalés comme tels.</p>
+</div></footer>
+</body></html>

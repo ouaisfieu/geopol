@@ -1,0 +1,88 @@
+---
+{
+  "title": "Technologie et IA : puces, câbles et zone grise",
+  "short": "Technologie et IA",
+  "section": "forces",
+  "description": "La règle américaine sur les centres de données du 19 novembre 2026, le report de l'AI Act, TSMC et les puces, les câbles sous-marins, la menace quantique et la militarisation de l'espace.",
+  "dek": "La rivalité technologique a déplacé le front : il ne s'agit plus seulement de savoir où sont livrées les puces, mais qui utilise la puissance de calcul. Au même moment, les câbles qui portent Internet deviennent des cibles, et l'Europe repousse sa propre régulation.",
+  "scripts": ["maps"],
+  "figs": [
+    {"v": "19 nov.", "l": "entrée en vigueur de la règle américaine sur l'accès distant aux puces d'IA", "st": "ok"},
+    {"v": "12 M TPP", "l": "seuil de puissance au-delà duquel un centre de données servant des firmes chinoises doit avoir une licence", "st": "ok"},
+    {"v": "2 déc. 2027", "l": "nouvelle échéance de l'AI Act pour l'IA à haut risque, reportée de 16 mois", "st": "ok"},
+    {"v": "34 081", "l": "activités suspectes de navires près des câbles sous-marins au 2e trimestre 2026 (Windward)", "st": "nv"}
+  ],
+  "plate": {
+    "title": "La Baltique, laboratoire de la zone grise",
+    "alt": "Carte de la mer Baltique et de la mer du Nord, avec les couloirs de câbles du golfe de Finlande et l'île énergétique belge.",
+    "legend": [["sw-pt", "Lieu cité"], ["sw-b", "Pays riverains membres de l'OTAN"]],
+    "src": "Projection azimutale équivalente. Sources : Windward, Starboard Intelligence, dossier de recherche du projet. Tracés de câbles non représentés.",
+    "cfg": {
+      "proj": "aea", "extent": [[-4, 50], [32, 66]], "center": [14, 58], "grat": [5, 5],
+      "fill": {"FIN": "b", "EST": "b", "LVA": "b", "LTU": "b", "POL": "b", "DEU": "b", "DNK": "b", "SWE": "b", "NOR": "b", "NLD": "b", "BEL": "b", "GBR": "b"},
+      "points": [
+        {"name": "Golfe de Finlande", "lon": 25.5, "lat": 59.75, "kind": "star", "note": "Tous les câbles entre la Finlande et l'Estonie partagent le même couloir étroit."},
+        {"name": "Kaliningrad", "lon": 20.5, "lat": 54.7, "note": "Enclave russe au cœur de la Baltique."},
+        {"name": "Saint-Pétersbourg", "lon": 30.3, "lat": 59.94, "dx": -7, "anchor": "end", "dy": -6, "note": "Port d'attache de la flotte fantôme russe en Baltique."},
+        {"name": "Île Princesse Élisabeth", "lon": 2.55, "lat": 51.6, "kind": "sq", "dy": -8, "note": "Future île énergétique belge, à 45 km des côtes, reliée au Royaume-Uni et au Danemark."},
+        {"name": "Redu (ESEC)", "lon": 5.16, "lat": 50.0, "kind": "sq", "dy": 14, "note": "Centre de cybersécurité spatiale de l'Agence spatiale européenne, en Belgique."}
+      ],
+      "labels": [{"text": "Suède", "lon": 15, "lat": 62.5}, {"text": "Finlande", "lon": 26, "lat": 63}, {"text": "Russie", "lon": 30.5, "lat": 57.2}],
+      "water": [{"text": "Mer Baltique", "lon": 19, "lat": 57}, {"text": "Mer du Nord", "lon": 3.5, "lat": 56}]
+    }
+  },
+  "sources": [
+    ["Fenwick, Dechert, Sidley : analyses de la règle BIS sur l'accès distant (novembre 2026)", "https://eccnfinder.com/guides/ai-chip-export-controls-2026/"],
+    ["Windward, Q2 2026 Undersea Cables Risk Report", "https://windward.ai/knowledge-base/q2-2026-undersea-cables-risk-report/"],
+    ["Starboard Intelligence, Where submarine cables are most at risk in 2026", "https://www.starboardintelligence.com/learn/where-submarine-cables-are-most-at-risk-in-2026"],
+    ["International AI Safety Report 2026", "https://yoshuabengio.org/en/publication/international-ai-safety-report-2026"],
+    ["IAI, Beyond the European Chips Act", "https://www.iai.it/en/publications/c41/beyond-european-chips-act-eu-supply-chain-dependencies-china-taiwan-and-united"],
+    ["Defense One, contrats d'intercepteurs spatiaux du Golden Dome (avril 2026)", "https://www.defenseone.com/threats/2026/04/space-force-picks-firms-develop-golden-domes-space-based-interceptors/413118/"]
+  ]
+}
+---
+<div class="essentiel">
+  <h2>L'essentiel</h2>
+  <ul>
+    <li>Washington contrôle désormais l'usage de la puissance de calcul, et plus seulement la destination des puces : tout centre de données servant massivement des firmes chinoises a besoin d'une licence, où qu'il soit.</li>
+    <li>L'UE a reporté de 16 mois le cœur de son règlement sur l'IA. La gouvernance de l'IA se décide dans la rivalité, pas dans la régulation.</li>
+    <li>Les câbles sous-marins sont devenus des cibles de la zone grise, de la Baltique à la mer Rouge.</li>
+    <li>L'espace se militarise, avec le Golden Dome américain et des armes anti-satellites de plus en plus discrètes.</li>
+  </ul>
+</div>
+
+<h2>Contrôler qui calcule</h2>
+<p>Publiée au Federal Register le 19 novembre 2026, la règle du Bureau de l'industrie et de la sécurité (BIS) intitulée « Addressing Remote Access to Advanced Semiconductors » change la logique des contrôles [[ok]]. Une licence est désormais exigée pour exporter des puces d'IA avancées vers <em>tout</em> centre de données, quel que soit le pays, s'il fournit plus de 12 millions d'unités de puissance (<a href="{root}glossaire/#tpp">TPP</a>) à des entreprises dont la maison mère est en Chine, à Hong Kong, à Macao ou dans un pays sous embargo. Les centres interconnectés sont additionnés.</p>
+<p>La règle impose des licences renforcées pour l'Indonésie, la Malaisie, Singapour, la Thaïlande et le Brésil, et abroge formellement la règle de « diffusion de l'IA » de l'ère Biden, avec son système de niveaux par pays. Le calendrier est serré :</p>
+<ul>
+  <li><strong>21 décembre 2026</strong> : fin des expéditions déjà en transit ;</li>
+  <li><strong>19 janvier 2027</strong> : fin des commentaires publics ;</li>
+  <li><strong>17 février 2027</strong> : les centres existants qui servent des clients concernés doivent avoir leur licence.</li>
+</ul>
+<p>Selon la presse spécialisée, TSMC et Samsung auraient suspendu certaines livraisons à des clients chinois le jour même, y compris sur des procédés anciens de 16 nanomètres [[nv]]. À Washington, la loi de programmation militaire reste bloquée, entre autres, sur les contrôles à l'exportation des puces.</p>
+
+<h3>Taïwan et le goulet des puces</h3>
+<p>TSMC concentre une part critique de la fabrication des puces d'IA les plus avancées. Au troisième trimestre 2026, les procédés de 7 nanomètres et moins représentaient 79 % de son chiffre d'affaires sur tranches. Malgré 165 milliards de dollars annoncés en Arizona et des usines au Japon et en Allemagne, les nœuds les plus avancés restent à Taïwan. L'Europe, elle, peine à approcher l'objectif de 20 % de la production mondiale en 2030 fixé par son <em>Chips Act</em> ; elle compte surtout sur la recherche, où le centre belge imec joue un rôle de premier plan (voir <a href="{root}belgique/">Belgique</a>).</p>
+
+<h2>L'Europe repousse l'AI Act</h2>
+<p>Le règlement « omnibus numérique », proposé par la Commission en novembre 2025, a été adopté en 2026 et publié comme règlement (UE) 2026/1744, en vigueur depuis le 27 juillet [[ok]]. Il repousse les obligations sur l'IA à haut risque autonome au 2 décembre 2027, au lieu d'août 2026, et celles sur l'IA intégrée à des produits réglementés au 2 août 2028. Restent inchangées les interdictions de l'article 5, en vigueur depuis février 2025, et les obligations des modèles d'IA à usage général. Depuis le 2 décembre 2026, les systèmes déjà déployés doivent marquer les contenus synthétiques. L'omnibus ajoute l'interdiction des systèmes générant des images intimes non consenties et des contenus pédocriminels.</p>
+<p>À Shenzhen, la Chine a plaidé pour une supervision internationale de l'IA ; les États-Unis s'y sont opposés. L'<em>International AI Safety Report 2026</em>, coordonné par Yoshua Bengio, estime que les capacités des modèles progressent plus vite que les garde-fous institutionnels. La désinformation produite par l'IA figure au deuxième rang des risques mondiaux à court terme selon le Forum économique mondial.</p>
+
+<h2>Les câbles sous-marins dans la zone grise</h2>
+<p>Environ 500 à 600 câbles en fibre optique portent la quasi-totalité du trafic intercontinental de données. Le chiffre souvent cité de 99 % vaut pour les flux <em>intercontinentaux</em> : une grande partie de la navigation quotidienne est servie localement, sans traverser d'océan. La nuance compte, mais la vulnérabilité est réelle.</p>
+<p>Chaque année, environ 150 à 200 câbles sont endommagés, l'immense majorité par des ancres et des chaluts. Cette fréquence offre un écran idéal pour dissimuler un sabotage. Au deuxième trimestre 2026, l'analyste maritime Windward a relevé 34 081 activités de navires à très faible vitesse près des câbles [[nv]]. Le volume total d'activités des navires d'États jugés préoccupants a baissé, mais les incidents impliquant des navires chinois à haut risque de pêche illicite ont bondi de 80,6 %, et le temps de stationnement des navires de service iraniens a doublé. La réparation est elle-même un goulet : le monde ne compte qu'une soixantaine de navires câbliers, avec un délai médian d'environ 40 jours.</p>
+<p>L'OTAN a pérennisé l'opération <em>Baltic Sentry</em>, lancée en janvier 2025. Selon Starboard Intelligence, cinq des vingt-cinq grandes régions d'atterrissement présentent un risque extrême, dont quatre en Asie-Pacifique, notamment autour du détroit de Taïwan. Les pays en développement sont les plus exposés : en 2024, un glissement de terrain sous-marin au large de la Côte d'Ivoire avait coupé quatre câbles et plongé treize pays africains dans le noir numérique.</p>
+
+<h2>La menace quantique et l'espace</h2>
+<p>Les agences de sécurité redoutent le « Q-Day », le jour où un ordinateur quantique pourra casser la cryptographie actuelle, que plusieurs analyses situent vers 2030. La menace est déjà active : des adversaires archivent des données chiffrées pour les déchiffrer plus tard. Les standards de cryptographie post-quantique existent depuis 2024, mais début 2026, seules 5 % des organisations les avaient déployés [[nv]].</p>
+<p>Dans l'espace, les États-Unis développent le Golden Dome, un bouclier antimissile de 185 milliards de dollars avec des intercepteurs spatiaux dont les premières démonstrations en vol sont attendues en 2027 [[new]]. La Russie et la Chine multiplient les satellites capables de manœuvrer près des autres. Voir <a href="{root}forces/nucleaire-armement/">Nucléaire et réarmement</a>.</p>
+
+<h2>Lecture géopolitique</h2>
+<p>Les technologies numériques semblent immatérielles. Elles reposent pourtant sur une géographie très concrète : des fonderies à Taïwan, des métaux raffinés en Chine, des câbles posés dans des couloirs étroits, des stations d'atterrissement sur quelques côtes. La géopolitique des infrastructures consiste à repérer ces points de passage obligés, comme Mahan repérait les détroits. Voir le <a href="{root}apprendre/cas/">cas d'étude sur les câbles et l'Arctique</a>.</p>
+
+<h2>À surveiller</h2>
+<div class="watch"><dl>
+  <dt>21 décembre, 19 janvier, 17 février</dt><dd>Échéances de la règle américaine sur les centres de données.</dd>
+  <dt>10 janvier 2027</dt><dd>Fin de la trêve sur les terres rares, levier chinois face aux puces.</dd>
+  <dt>2027</dt><dd>Révision éventuelle du Chips Act européen ; premiers effets du marquage des contenus synthétiques.</dd>
+</dl></div>

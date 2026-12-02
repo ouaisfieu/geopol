@@ -1,0 +1,113 @@
+---
+{
+  "title": "Module 2. Les grandes théories, de la mer au discours",
+  "short": "2. Les grandes théories",
+  "section": "apprendre",
+  "scripts": ["maps"],
+  "description": "Mahan et la puissance maritime, Mackinder et le Heartland, Spykman et le Rimland, Brzezinski, les stratégies territoriales récurrentes, puis la géopolitique critique d'Ó Tuathail et d'Agnew et le piège territorial. Avec une carte interactive.",
+  "dek": "Les premiers théoriciens ont cherché des lois planétaires dans l'opposition entre puissances de la mer et puissances de la terre. Leurs cartes ont inspiré des stratégies réelles, de l'endiguement de l'URSS aux rivalités d'aujourd'hui. À partir des années 1990, un courant critique a montré que ces cartes étaient aussi des discours.",
+  "figs": [
+    {"v": "1890", "l": "Mahan publie L'Influence de la puissance maritime sur l'histoire"},
+    {"v": "1904", "l": "Mackinder décrit le « pivot géographique de l'histoire »"},
+    {"v": "1944", "l": "Spykman oppose le Rimland au Heartland"},
+    {"v": "1996", "l": "Ó Tuathail publie Critical Geopolitics"}
+  ],
+  "sources": [
+    ["Halford Mackinder, « The Geographical Pivot of History », 1904 (présentation)", "https://ojs.elte.hu/jesz/article/download/5530/4477/11894"],
+    ["Heartland, Rimland and the Grand Chessboard (ResearchGate)", "https://www.researchgate.net/publication/367691440_Heartland_Rimland_and_the_Grand_Chessboard_Deciphering_the_Great_Power_Politics_in_Central_Asia"],
+    ["Gearóid Ó Tuathail et Simon Dalby, Rethinking Geopolitics (introduction)", "https://criticalgeopolitics.com/wp-content/uploads/2011/01/toaldalby_rethinkinggeopoliticsintro_1998.pdf"],
+    ["Wikipédia, Géopolitique", "https://fr.wikipedia.org/wiki/G%C3%A9opolitique"]
+  ]
+}
+---
+<div class="essentiel">
+  <h2>À retenir</h2>
+  <ul>
+    <li>La géopolitique classique oppose <strong>puissances maritimes</strong> et <strong>puissances continentales</strong>.</li>
+    <li>Mackinder place le cœur de la puissance mondiale dans le <strong>Heartland</strong> eurasiatique ; Spykman lui oppose le <strong>Rimland</strong>, la ceinture littorale de l'Eurasie.</li>
+    <li>La <strong>géopolitique critique</strong> montre que les cartes et les étiquettes (« axe du mal », « rideau de fer ») sont des constructions politiques, et met en garde contre le <strong>piège territorial</strong>.</li>
+  </ul>
+</div>
+
+<h2>La mer contre la terre</h2>
+<p>Entre la fin du XIXe et le milieu du XXe siècle, une première génération de théoriciens cherche des lois planétaires. Leur opposition centrale est celle des <strong>thalassocraties</strong>, puissances qui tirent leur force du commerce maritime, et des puissances continentales. L'histoire en fournit des exemples : Venise et Gênes, puis le Royaume-Uni au XIXe siècle, ont prospéré en contournant les routes terrestres, appauvrissant au passage les foires de Champagne ou les routes caravanières d'Arabie.</p>
+<p>En 1890, l'officier de marine américain <strong>Alfred Thayer Mahan</strong> publie <i>L'Influence de la puissance maritime sur l'histoire</i>. Sa thèse : la maîtrise des mers conditionne la prospérité, la sécurité et l'influence d'un État. Le livre inspire la course aux flottes de guerre de la fin du XIXe siècle, notamment en Allemagne face à la Royal Navy. Il est encore lu aujourd'hui, notamment par les stratèges navals chinois.</p>
+
+<h2>Mackinder et le Heartland</h2>
+<p>Le 25 janvier 1904, le géographe britannique <strong>Halford Mackinder</strong> répond à Mahan dans une conférence restée célèbre, « Le pivot géographique de l'histoire ». Les grandes explorations sont terminées, dit-il : le monde forme désormais un système clos, où tout basculement de puissance se répercute partout. Et le chemin de fer change la donne : il permet enfin aux puissances terrestres de rivaliser avec la mobilité des flottes.</p>
+<p>Mackinder découpe le globe autour de l'« Île mondiale » (Europe, Asie, Afrique). En son centre, une <strong>zone pivot</strong> inaccessible aux marines : le cœur de l'Eurasie, de la Volga à la Sibérie orientale. Autour, un croissant intérieur (Europe occidentale, Moyen-Orient, Inde, Chine), puis un croissant extérieur (îles Britanniques, Japon, Amériques, Australie). En 1919, il rebaptise la zone pivot <strong>Heartland</strong>, l'étend vers l'Europe orientale, et résume sa thèse en une formule célèbre : qui tient l'Europe orientale tient le Heartland ; qui tient le Heartland tient l'Île mondiale ; qui tient l'Île mondiale tient le monde.</p>
+
+<figure class="plate" id="theory-plate">
+  <div class="proj-bar">
+    <div class="seg" role="group" aria-label="Choisir une théorie">
+      <button type="button" data-theory="h1904" aria-pressed="true">Mackinder, 1904</button>
+      <button type="button" data-theory="h1919" aria-pressed="false">Mackinder, 1919</button>
+      <button type="button" data-theory="rim" aria-pressed="false">Spykman, 1944</button>
+    </div>
+    <p class="proj-note" id="theory-note" aria-live="polite"></p>
+  </div>
+  <div class="plate-inner"><div class="plate-map wide" aria-label="Carte de l'Eurasie montrant le Heartland de Mackinder et le Rimland de Spykman"><noscript><p class="noscript-note">Activez JavaScript pour afficher la carte. Le texte ci-dessus décrit les mêmes zones.</p></noscript></div></div>
+  <figcaption class="plate-cap">
+    <span class="t">Heartland et Rimland : deux lectures de l'Eurasie</span>
+    <ul class="legend"><li><span class="sw sw-zone-a"></span>Zone pivot ou Heartland</li><li><span class="sw sw-zone-b"></span>Rimland</li></ul>
+    <span class="src">Contours simplifiés et approximatifs, d'après Mackinder (1904, 1919) et Spykman (1944). Ces zones n'ont jamais eu de limites précises.</span>
+  </figcaption>
+  <script type="application/json">{
+    "extent": [[-15, -8], [150, 78]], "rotate": -65,
+    "views": {
+      "h1904": {
+        "note": "1904 : la « zone pivot » couvre le cœur de l'Eurasie, de la Volga à la Sibérie orientale, hors d'atteinte des flottes. Le Transsibérien, alors en voie d'achèvement, inquiète Mackinder.",
+        "zones": [{"coords": [[47, 48], [52, 41], [60, 37], [75, 38], [90, 43], [105, 46], [120, 48], [135, 54], [140, 70], [110, 77], [80, 76], [60, 70], [46, 66], [42, 56], [47, 48]], "color": "var(--amber)"}],
+        "labels": [{"text": "Zone pivot", "lon": 90, "lat": 60}]
+      },
+      "h1919": {
+        "note": "1919 : le Heartland s'étend vers l'Europe orientale et les hauts plateaux d'Asie. D'où la célèbre formule : qui tient l'Europe orientale tient le Heartland.",
+        "zones": [{"coords": [[18, 46], [30, 42], [45, 40], [55, 36], [70, 31], [90, 29], [105, 34], [120, 42], [135, 50], [142, 70], [110, 78], [80, 77], [50, 71], [30, 70], [21, 60], [16, 52], [18, 46]], "color": "var(--amber)"}],
+        "labels": [{"text": "Heartland", "lon": 85, "lat": 58}, {"text": "Europe orientale", "lon": 28, "lat": 52}]
+      },
+      "rim": {
+        "note": "1944 : pour Spykman, la clé est l'anneau littoral de l'Eurasie, le Rimland, qui concentre population, industrie et accès aux océans. Cette lecture inspirera l'endiguement de l'URSS pendant la guerre froide.",
+        "zones": [
+          {"coords": [[18, 46], [30, 42], [45, 40], [55, 36], [70, 31], [90, 29], [105, 34], [120, 42], [135, 50], [142, 70], [110, 78], [80, 77], [50, 71], [30, 70], [21, 60], [16, 52], [18, 46]], "color": "var(--amber)"},
+          {"coords": [[-10, 36], [16, 37], [27, 40], [18, 46], [16, 52], [21, 60], [25, 70], [15, 69], [5, 62], [-6, 54], [-10, 44], [-10, 36]], "color": "var(--route)"},
+          {"coords": [[27, 40], [45, 40], [55, 36], [62, 30], [60, 22], [52, 16], [44, 12], [36, 22], [32, 31], [27, 36], [27, 40]], "color": "var(--route)"},
+          {"coords": [[62, 30], [70, 31], [90, 29], [96, 22], [90, 10], [80, 6], [70, 18], [62, 24], [62, 30]], "color": "var(--route)"},
+          {"coords": [[96, 22], [105, 34], [120, 42], [135, 50], [142, 46], [132, 33], [122, 20], [110, 2], [100, -4], [94, 6], [96, 22]], "color": "var(--route)"}
+        ],
+        "labels": [{"text": "Heartland", "lon": 85, "lat": 58}, {"text": "Rimland", "lon": 4, "lat": 49}, {"text": "Rimland", "lon": 112, "lat": 27}]
+      }
+    }
+  }</script>
+</figure>
+
+<h2>Spykman et le Rimland</h2>
+<p>En 1942 puis en 1944, le professeur américain <strong>Nicholas Spykman</strong> retourne la thèse de Mackinder. Le Heartland est surestimé, objecte-t-il : climat extrême, peu de terres cultivables, distances immenses. La vraie richesse se trouve sur la ceinture littorale de l'Eurasie, qu'il baptise <strong>Rimland</strong> : c'est là que vivent la majorité des humains, que se concentrent l'industrie et une grande partie du pétrole, et que s'ouvre l'accès aux océans. Sa contre-formule : qui contrôle le Rimland domine l'Eurasie ; qui domine l'Eurasie contrôle les destinées du monde.</p>
+<p>Cette lecture inspire directement la stratégie américaine d'<strong>endiguement</strong> de l'URSS pendant la guerre froide : alliances et bases tout autour de l'Eurasie, de l'OTAN au Japon. Dans les années 1990, <strong>Zbigniew Brzezinski</strong> la prolonge avec son « Grand Échiquier » : empêcher toute puissance rivale d'unifier l'Eurasie.</p>
+
+<h2>Des stratégies qui reviennent</h2>
+<p>À côté de ces grands modèles, l'histoire montre des stratégies territoriales récurrentes, bien antérieures au mot « géopolitique » :</p>
+<ul>
+  <li>Le <strong>glacis</strong> : créer des zones tampons pour éloigner la menace du centre du pouvoir, de l'Égypte ancienne aux marches carolingiennes. L'argument russe sur l'Ukraine en relève.</li>
+  <li>La <strong>vassalisation</strong> : laisser une autonomie formelle aux territoires soumis, sur le modèle de l'Empire perse achéménide.</li>
+  <li>Le <strong>contrôle des passages</strong> : cols, fleuves, détroits. Le blocus d'<a href="{root}forces/energie-detroits/">Ormuz</a> en 2026 en est la version contemporaine.</li>
+</ul>
+<p>Les théoriciens classiques n'avaient anticipé ni les missiles, ni les drones, ni la finance mondialisée, ni les câbles sous-marins. Pourtant, les grands foyers de tension de 2026 recoupent encore étonnamment leurs cartes : l'Ukraine sur le seuil du Heartland, le Moyen-Orient et Taïwan sur le Rimland. Aucun des deux modèles ne suffit à les expliquer, mais ils restent des grilles de lecture utiles.</p>
+
+<h2>La révolution critique</h2>
+<p>À partir des années 1990, un courant anglophone bouscule cet héritage : la <strong>géopolitique critique</strong>, portée par Gearóid Ó Tuathail (Gerard Toal), John Agnew et Simon Dalby. Nourris de constructivisme et d'approches postcoloniales et féministes, ces chercheurs refusent le regard surplombant des stratèges classiques, cet « œil olympien » qui prétend voir le monde d'en haut, objectivement, alors qu'il justifie souvent l'expansion de son propre État.</p>
+<p>Pour eux, l'espace mondial n'est pas une réalité qu'on enregistre : il est <em>écrit</em>. Dirigeants, conseillers et centres de réflexion produisent des étiquettes spatiales, « rideau de fer », « Tiers Monde », « axe du mal », qui tracent une frontière entre un « nous » et une menace extérieure. Analyser la géopolitique, c'est aussi analyser ces discours.</p>
+<p>John Agnew met en garde contre le <strong>piège territorial</strong> : traiter les États de la carte comme des contenants fixes et homogènes, en oubliant les luttes, les violences et les mythes qui ont fabriqué leurs frontières, et les acteurs qui en contestent le contrôle. Les géographes féministes ont prolongé ce regard jusqu'à l'échelle du quotidien et des corps.</p>
+
+<div class="table-scroll"><table>
+  <thead><tr><th>Courant</th><th>Période</th><th>Idée centrale</th><th>Regard sur la carte</th></tr></thead>
+  <tbody>
+    <tr><td>Classique (Mahan, Mackinder, Spykman, Haushofer)</td><td>Fin XIXe – milieu XXe siècle</td><td>Océans, reliefs et masses continentales structurent les rivalités de puissance</td><td>Un échiquier matériel où l'on conquiert ou contient des zones pivots</td></tr>
+    <tr><td>École française (Lacoste, Hérodote)</td><td>Fin des années 1970</td><td>Toute rivalité sur un territoire mobilise plusieurs échelles et des représentations contradictoires</td><td>Un outil de pouvoir à analyser, en croisant terrain, histoire et récits</td></tr>
+    <tr><td>Critique (Ó Tuathail, Agnew, Dalby)</td><td>Années 1990</td><td>La géopolitique est une pratique discursive qui fabrique identités et menaces</td><td>Une construction politique à déconstruire</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Pour s'exercer</h2>
+<div class="callout">
+  <p>Relevez dans un discours politique récent une expression qui découpe le monde : « Sud global », « monde libre », « axe », « pays sûrs ». Qui l'a forgée ? Qui inclut-elle et qui exclut-elle ? Quelle action justifie-t-elle ? Vous venez de faire de la géopolitique critique.</p>
+</div>

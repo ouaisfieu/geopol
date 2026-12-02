@@ -1,0 +1,52 @@
+---
+{
+  "title": "Le monde, région par région",
+  "short": "Le monde",
+  "section": "monde",
+  "description": "Six chapitres régionaux pour comprendre la géopolitique au 1er décembre 2026 : Moyen-Orient, Europe et Ukraine, États-Unis, Indo-Pacifique, Afrique, Amériques.",
+  "dek": "Six théâtres, six chapitres. Chacun s'ouvre sur une carte, résume l'essentiel, puis détaille les faits, les acteurs, les lectures possibles et les échéances à surveiller.",
+  "scripts": ["maps"],
+  "figs": [
+    {"v": "65", "l": "conflits impliquant des États en 2025, dont 8 entre États, un record depuis 1946", "st": "ok"},
+    {"v": "244 600", "l": "morts liées à la violence organisée en 2025 (UCDP)", "st": "ok"},
+    {"v": "118,2 M", "l": "personnes déplacées de force à la mi-2026, une sur 70", "st": "ok"}
+  ],
+  "plate": {
+    "title": "Les six chapitres de l'atlas",
+    "alt": "Carte du monde découpée en six régions, avec les zones de guerre hachurées.",
+    "cls": "wide",
+    "legend": [["sw-hatch", "Guerre ouverte"], ["sw-hatch2", "Conflit armé"], ["sw-pt", "Repère de chapitre"]],
+    "src": "Découpage de l'atlas. Sources des conflits : UCDP, ICG, dossier de recherche du projet.",
+    "cfg": {
+      "res": "110m", "extent": [[-170, -56], [180, 80]], "grat": [20, 20],
+      "hatch": ["UKR", "IRN", "ISR", "LBN", "PSE", "YEM", "SDN", "COD", "MMR"],
+      "hatch2": ["MLI", "BFA", "NER", "SOM", "ETH", "NGA", "HTI", "SYR", "PAK", "AFG"],
+      "points": [
+        {"name": "Moyen-Orient", "lon": 47, "lat": 30, "kind": "sq", "note": "Guerre contre l'Iran, Ormuz, Liban, Gaza, mer Rouge."},
+        {"name": "Europe et Ukraine", "lon": 22, "lat": 50, "kind": "sq", "dx": -8, "anchor": "end", "note": "Guerre d'attrition, réarmement, élections qui rebattent les cartes."},
+        {"name": "États-Unis", "lon": -98, "lat": 39, "kind": "sq", "note": "Raz-de-marée démocrate, guerre et droits de douane."},
+        {"name": "Indo-Pacifique", "lon": 112, "lat": 28, "kind": "sq", "note": "Chine, Taïwan, Corées, Japon, Inde."},
+        {"name": "Afrique", "lon": 20, "lat": 5, "kind": "sq", "note": "Soudan, RDC, Sahel, Corne de l'Afrique."},
+        {"name": "Amériques", "lon": -62, "lat": -12, "kind": "sq", "note": "Venezuela, Brésil, Colombie, Mexique, Cuba, Haïti."}
+      ]
+    }
+  }
+}
+---
+<p>Le monde de 2026 ne se découpe pas proprement. La guerre contre l'Iran fait monter le prix de l'essence dans l'Ohio, ce qui a pesé sur les élections américaines, lesquelles décideront du financement de cette même guerre. Les terres rares chinoises conditionnent l'industrie automobile allemande, et les avoirs russes gelés à Bruxelles deviennent une monnaie d'échange dans une négociation sur l'Ukraine. Le découpage régional qui suit est donc une commodité de lecture, pas une thèse.</p>
+
+<p>Chaque chapitre suit la même logique, celle de la <a href="{root}apprendre/methode/">méthode géopolitique</a> : localiser, changer d'échelle, remonter le temps, puis confronter les représentations des acteurs. Les chiffres portent un statut de vérification ; les points encore incertains sont signalés comme tels.</p>
+
+<h2>Les six chapitres</h2>
+<ol class="module-list plain">
+  <li><div><h3><a href="{root}monde/moyen-orient/">Moyen-Orient : la guerre d'Ormuz</a></h3><p>Depuis le 28 février, la guerre contre l'Iran a fermé à moitié le détroit le plus stratégique du monde. Le Liban est de nouveau en guerre, Gaza vit un cessez-le-feu qui se vide de sa substance, et Israël cherche un gouvernement.</p></div></li>
+  <li><div><h3><a href="{root}monde/europe-ukraine/">Europe et Ukraine : l'attrition et le réarmement</a></h3><p>La cinquième année de guerre s'achève sur une offre de cessez-le-feu ukrainienne. L'Europe se réarme sous pression américaine, pendant que les électeurs renversent Orbán, Vučić et peut-être Sánchez.</p></div></li>
+  <li><div><h3><a href="{root}monde/etats-unis/">États-Unis : le président face au nouveau Congrès</a></h3><p>Le vote sanction du 3 novembre redonne au Congrès le pouvoir de la bourse. La guerre, les droits de douane et le budget se jouent désormais à deux.</p></div></li>
+  <li><div><h3><a href="{root}monde/indo-pacifique/">Indo-Pacifique : la Chine achète du temps</a></h3><p>Purge de l'armée chinoise, sommet de Shenzhen, Taïwan sous pression, Corée du Nord nucléaire « irréversible » et une Inde qui ménage tout le monde.</p></div></li>
+  <li><div><h3><a href="{root}monde/afrique/">Afrique : les guerres qu'on oublie</a></h3><p>Soudan coupé en deux, est de la RDC aux mains du M23 et frappé par Ebola, Bamako sous blocus, Éthiopie et Érythrée au bord de la guerre.</p></div></li>
+  <li><div><h3><a href="{root}monde/ameriques/">Amériques : la doctrine de l'hémisphère</a></h3><p>Capture de Maduro, droite victorieuse en Colombie, Lula réélu au Brésil, Mexique en renégociation permanente, Cuba étranglée, Haïti abandonnée.</p></div></li>
+</ol>
+
+<h2>Ce qui relie les régions</h2>
+<p>Trois mécanismes traversent tous les chapitres. Le premier est énergétique : le choc d'Ormuz fait remonter l'inflation partout, affaiblit les importateurs et enrichit les exportateurs hors de la zone de guerre. Le deuxième est politique : dans de nombreux pays, les électeurs sanctionnent les sortants, ce qui rend les engagements internationaux plus fragiles. Le troisième est institutionnel : les règles communes reculent (désarmement, climat, santé), remplacées par des marchandages bilatéraux.</p>
+<p>Les <a href="{root}forces/">forces de fond</a> détaillent ces mécanismes. L'<a href="{root}atlas/">atlas à calques</a> permet de les voir sur une même carte.</p>

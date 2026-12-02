@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le monde, région par région | Géopol</title>
+<meta name="description" content="Six chapitres régionaux pour comprendre la géopolitique au 1er décembre 2026 : Moyen-Orient, Europe et Ukraine, États-Unis, Indo-Pacifique, Afrique, Amériques.">
+<link rel="canonical" href="https://ouaisfieu.github.io/geopol/monde/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Géopol">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:title" content="Le monde, région par région">
+<meta property="og:description" content="Six chapitres régionaux pour comprendre la géopolitique au 1er décembre 2026 : Moyen-Orient, Europe et Ukraine, États-Unis, Indo-Pacifique, Afrique, Amériques.">
+<meta property="og:url" content="https://ouaisfieu.github.io/geopol/monde/">
+<meta property="og:image" content="https://ouaisfieu.github.io/geopol/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E2EAE8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1B23" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/source-serif-4-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>try{var t=localStorage.getItem('geopol-theme');if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script src="../assets/vendor/d3.min.js" defer></script>
+<script src="../assets/vendor/d3-geo-projection.min.js" defer></script>
+<script src="../assets/vendor/topojson-client.min.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/maps.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://ouaisfieu.github.io/geopol/#site", "name": "Géopol", "url": "https://ouaisfieu.github.io/geopol/", "inLanguage": "fr", "description": "Atlas critique de la géopolitique mondiale au 1er décembre 2026, avec un regard belge.", "potentialAction": {"@type": "SearchAction", "target": "https://ouaisfieu.github.io/geopol/recherche/?q={q}", "query-input": "required name=q"}}, {"@type": "Article", "headline": "Le monde, région par région", "description": "Six chapitres régionaux pour comprendre la géopolitique au 1er décembre 2026 : Moyen-Orient, Europe et Ukraine, États-Unis, Indo-Pacifique, Afrique, Amériques.", "url": "https://ouaisfieu.github.io/geopol/monde/", "inLanguage": "fr", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Claude (Anthropic)"}, "isPartOf": {"@id": "https://ouaisfieu.github.io/geopol/#site"}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Géopol", "item": "https://ouaisfieu.github.io/geopol/"}, {"@type": "ListItem", "position": 2, "name": "Le monde", "item": "https://ouaisfieu.github.io/geopol/monde/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="../" aria-label="Géopol, accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="16" cy="16" rx="6" ry="13.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 12h26.8M2.6 20h26.8" stroke="currentColor" stroke-width="1.4"/><path d="M16 2.5v27" stroke="currentColor" stroke-width="1.4"/><circle cx="20.6" cy="10.4" r="2.6" fill="var(--fire)"/></svg><b>Géopol</b></a>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="../monde/" aria-current="page">Le monde</a><a href="../forces/">Forces de fond</a><a href="../belgique/">Belgique</a><a href="../apprendre/">Apprendre</a><a href="../atlas/">Atlas</a><a href="../agenda/">Agenda</a><a href="../verification/">Vérifier</a></nav>
+<div class="head-tools">
+<form class="search-mini" id="search-mini" action="../recherche/" role="search"><label class="sr-only" for="q-mini">Rechercher dans le site</label><input id="q-mini" name="q" type="search" placeholder="Rechercher" autocomplete="off"></form>
+<button class="icon-btn" id="theme-btn" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+<button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+</div></div></header>
+<main id="contenu" class="wrap"><nav class="crumbs" aria-label="Fil d'Ariane"><ol><li><a href="../">Accueil</a></li><li aria-current="page">Le monde</li></ol></nav><header class="page-head"><h1>Le monde, région par région</h1><p class="chapo">Six théâtres, six chapitres. Chacun s'ouvre sur une carte, résume l'essentiel, puis détaille les faits, les acteurs, les lectures possibles et les échéances à surveiller.</p><span class="stamp">État au 1er décembre 2026, mis à jour le 2 décembre 2026</span></header><figure class="plate" data-plate id="plate-main"><div class="plate-inner"><div class="plate-map wide" aria-label="Carte du monde découpée en six régions, avec les zones de guerre hachurées."><noscript><p class="noscript-note">Activez JavaScript pour afficher la carte.</p></noscript></div></div><figcaption class="plate-cap"><span class="t">Les six chapitres de l&#x27;atlas</span><ul class="legend"><li><span class="sw sw-hatch"></span>Guerre ouverte</li><li><span class="sw sw-hatch2"></span>Conflit armé</li><li><span class="sw sw-pt"></span>Repère de chapitre</li></ul><span class="src">Découpage de l&#x27;atlas. Sources des conflits : UCDP, ICG, dossier de recherche du projet.</span></figcaption><script type="application/json">{"res": "110m", "extent": [[-170, -56], [180, 80]], "grat": [20, 20], "hatch": ["UKR", "IRN", "ISR", "LBN", "PSE", "YEM", "SDN", "COD", "MMR"], "hatch2": ["MLI", "BFA", "NER", "SOM", "ETH", "NGA", "HTI", "SYR", "PAK", "AFG"], "points": [{"name": "Moyen-Orient", "lon": 47, "lat": 30, "kind": "sq", "note": "Guerre contre l'Iran, Ormuz, Liban, Gaza, mer Rouge."}, {"name": "Europe et Ukraine", "lon": 22, "lat": 50, "kind": "sq", "dx": -8, "anchor": "end", "note": "Guerre d'attrition, réarmement, élections qui rebattent les cartes."}, {"name": "États-Unis", "lon": -98, "lat": 39, "kind": "sq", "note": "Raz-de-marée démocrate, guerre et droits de douane."}, {"name": "Indo-Pacifique", "lon": 112, "lat": 28, "kind": "sq", "note": "Chine, Taïwan, Corées, Japon, Inde."}, {"name": "Afrique", "lon": 20, "lat": 5, "kind": "sq", "note": "Soudan, RDC, Sahel, Corne de l'Afrique."}, {"name": "Amériques", "lon": -62, "lat": -12, "kind": "sq", "note": "Venezuela, Brésil, Colombie, Mexique, Cuba, Haïti."}], "alt": "Carte du monde découpée en six régions, avec les zones de guerre hachurées."}</script></figure><details class="map-text small"><summary>Lire la carte en texte</summary><ul><li><b>Moyen-Orient</b> : Guerre contre l&#x27;Iran, Ormuz, Liban, Gaza, mer Rouge.</li><li><b>Europe et Ukraine</b> : Guerre d&#x27;attrition, réarmement, élections qui rebattent les cartes.</li><li><b>États-Unis</b> : Raz-de-marée démocrate, guerre et droits de douane.</li><li><b>Indo-Pacifique</b> : Chine, Taïwan, Corées, Japon, Inde.</li><li><b>Afrique</b> : Soudan, RDC, Sahel, Corne de l&#x27;Afrique.</li><li><b>Amériques</b> : Venezuela, Brésil, Colombie, Mexique, Cuba, Haïti.</li></ul></details><div class="layout"><aside class="cartouche" aria-label="Repères et sommaire"><section><h2>Repères</h2><div class="figs"><div class="fig"><span class="v">65</span><span class="l">conflits impliquant des États en 2025, dont 8 entre États, un record depuis 1946</span><span class="st st-ok">✓ Confirmé</span></div><div class="fig"><span class="v">244 600</span><span class="l">morts liées à la violence organisée en 2025 (UCDP)</span><span class="st st-ok">✓ Confirmé</span></div><div class="fig"><span class="v">118,2 M</span><span class="l">personnes déplacées de force à la mi-2026, une sur 70</span><span class="st st-ok">✓ Confirmé</span></div></div></section><section class="toc-block"><h2>Dans cette page</h2><ol class="toc"><li><a href="#les-six-chapitres">Les six chapitres</a></li><li><a href="#ce-qui-relie-les-regions">Ce qui relie les régions</a></li></ol></section></aside><div class="prose"><p>Le monde de 2026 ne se découpe pas proprement. La guerre contre l'Iran fait monter le prix de l'essence dans l'Ohio, ce qui a pesé sur les élections américaines, lesquelles décideront du financement de cette même guerre. Les terres rares chinoises conditionnent l'industrie automobile allemande, et les avoirs russes gelés à Bruxelles deviennent une monnaie d'échange dans une négociation sur l'Ukraine. Le découpage régional qui suit est donc une commodité de lecture, pas une thèse.</p>
+
+<p>Chaque chapitre suit la même logique, celle de la <a href="../apprendre/methode/">méthode géopolitique</a> : localiser, changer d'échelle, remonter le temps, puis confronter les représentations des acteurs. Les chiffres portent un statut de vérification ; les points encore incertains sont signalés comme tels.</p>
+
+<h2 id="les-six-chapitres">Les six chapitres</h2>
+<ol class="module-list plain">
+  <li><div><h3><a href="../monde/moyen-orient/">Moyen-Orient : la guerre d'Ormuz</a></h3><p>Depuis le 28 février, la guerre contre l'Iran a fermé à moitié le détroit le plus stratégique du monde. Le Liban est de nouveau en guerre, Gaza vit un cessez-le-feu qui se vide de sa substance, et Israël cherche un gouvernement.</p></div></li>
+  <li><div><h3><a href="../monde/europe-ukraine/">Europe et Ukraine : l'attrition et le réarmement</a></h3><p>La cinquième année de guerre s'achève sur une offre de cessez-le-feu ukrainienne. L'Europe se réarme sous pression américaine, pendant que les électeurs renversent Orbán, Vučić et peut-être Sánchez.</p></div></li>
+  <li><div><h3><a href="../monde/etats-unis/">États-Unis : le président face au nouveau Congrès</a></h3><p>Le vote sanction du 3 novembre redonne au Congrès le pouvoir de la bourse. La guerre, les droits de douane et le budget se jouent désormais à deux.</p></div></li>
+  <li><div><h3><a href="../monde/indo-pacifique/">Indo-Pacifique : la Chine achète du temps</a></h3><p>Purge de l'armée chinoise, sommet de Shenzhen, Taïwan sous pression, Corée du Nord nucléaire « irréversible » et une Inde qui ménage tout le monde.</p></div></li>
+  <li><div><h3><a href="../monde/afrique/">Afrique : les guerres qu'on oublie</a></h3><p>Soudan coupé en deux, est de la RDC aux mains du M23 et frappé par Ebola, Bamako sous blocus, Éthiopie et Érythrée au bord de la guerre.</p></div></li>
+  <li><div><h3><a href="../monde/ameriques/">Amériques : la doctrine de l'hémisphère</a></h3><p>Capture de Maduro, droite victorieuse en Colombie, Lula réélu au Brésil, Mexique en renégociation permanente, Cuba étranglée, Haïti abandonnée.</p></div></li>
+</ol>
+
+<h2 id="ce-qui-relie-les-regions">Ce qui relie les régions</h2>
+<p>Trois mécanismes traversent tous les chapitres. Le premier est énergétique : le choc d'Ormuz fait remonter l'inflation partout, affaiblit les importateurs et enrichit les exportateurs hors de la zone de guerre. Le deuxième est politique : dans de nombreux pays, les électeurs sanctionnent les sortants, ce qui rend les engagements internationaux plus fragiles. Le troisième est institutionnel : les règles communes reculent (désarmement, climat, santé), remplacées par des marchandages bilatéraux.</p>
+<p>Les <a href="../forces/">forces de fond</a> détaillent ces mécanismes. L'<a href="../atlas/">atlas à calques</a> permet de les voir sur une même carte.</p>
+<nav class="pager" aria-label="Pages voisines"><a class="next" href="../monde/moyen-orient/"><span>Suivant</span><b>Moyen-Orient et Ormuz</b></a></nav></div></div></main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<section><h2>Le monde</h2><ul>
+<li><a href="../monde/moyen-orient/">Moyen-Orient et Ormuz</a></li><li><a href="../monde/europe-ukraine/">Europe et Ukraine</a></li>
+<li><a href="../monde/etats-unis/">États-Unis</a></li><li><a href="../monde/indo-pacifique/">Indo-Pacifique</a></li>
+<li><a href="../monde/afrique/">Afrique</a></li><li><a href="../monde/ameriques/">Amériques</a></li></ul></section>
+<section><h2>Forces de fond</h2><ul>
+<li><a href="../forces/energie-detroits/">Énergie et détroits</a></li><li><a href="../forces/nucleaire-armement/">Nucléaire et réarmement</a></li>
+<li><a href="../forces/economie-commerce/">Économie et commerce</a></li><li><a href="../forces/technologie/">Technologie et IA</a></li>
+<li><a href="../forces/climat-sante-migrations/">Climat, santé, migrations</a></li><li><a href="../forces/democratie-elections/">Démocratie et élections</a></li></ul></section>
+<section><h2>Outils</h2><ul>
+<li><a href="../atlas/">Atlas à calques</a></li><li><a href="../chiffres/">Chiffres clés</a></li><li><a href="../agenda/">Agenda des échéances</a></li>
+<li><a href="../chronologie/">Chronologie 2026</a></li><li><a href="../scenarios/">Scénarios 2027</a></li><li><a href="../quiz/">Quiz</a></li><li><a href="../glossaire/">Glossaire</a></li></ul></section>
+<section><h2>Le site</h2><ul>
+<li><a href="../belgique/">La Belgique dans le monde</a></li><li><a href="../apprendre/">Cours d'introduction</a></li>
+<li><a href="../verification/">Ce qui est vérifié</a></li><li><a href="../sources/">Sources</a></li>
+<li><a href="../a-propos/">À propos et méthode</a></li><li><a href="../plan-du-site/">Plan du site</a></li></ul></section>
+</div>
+<p class="foot-note">État du monde arrêté au 1er décembre 2026, mis à jour le 2 décembre 2026. Textes rédigés par Claude (Anthropic) à partir d'un dossier de recherche et de sources publiques, sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>. Fonds de carte Natural Earth via world-atlas. Les chiffres provisoires sont signalés comme tels.</p>
+</div></footer>
+</body></html>

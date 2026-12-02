@@ -1,0 +1,93 @@
+---
+{
+  "title": "Afrique : les guerres qu'on oublie",
+  "short": "Afrique",
+  "section": "monde",
+  "description": "Soudan, est de la RDC et Ebola, blocus de Bamako au Sahel, risque de guerre entre l'Éthiopie et l'Érythrée, Nigeria et Somalie au 1er décembre 2026.",
+  "dek": "Pendant que le monde regarde Ormuz et l'Ukraine, l'Afrique subsaharienne concentre certaines des pires crises humanitaires de la planète. Elles s'aggravent au moment même où l'aide internationale s'effondre.",
+  "scripts": ["maps"],
+  "figs": [
+    {"v": "34 M", "l": "personnes ont besoin d'aide au Soudan, les deux tiers de la population", "st": "nv"},
+    {"v": "> 12 000", "l": "cas d'Ebola Bundibugyo en RDC au 24 novembre, plus de 5 900 décès", "st": "nv"},
+    {"v": "20 déc.", "l": "fin du mandat de la MONUSCO, la mission de l'ONU en RDC", "st": "nv"},
+    {"v": "2 oct.", "l": "rupture des relations entre l'Éthiopie et l'Érythrée", "st": "new"}
+  ],
+  "plate": {
+    "title": "Les crises africaines, décembre 2026",
+    "alt": "Carte de l'Afrique avec le Soudan, la RDC, le Sahel, l'Éthiopie et la Somalie hachurés, et des repères à Bamako, El Fasher, Goma, Assab et Mongbwalu.",
+    "cls": "tall",
+    "legend": [["sw-hatch", "Guerre ouverte"], ["sw-hatch2", "Conflit armé, insurrection"], ["sw-pt", "Lieu cité"], ["sw-ring", "Détroit perturbé"]],
+    "src": "Projection azimutale équivalente. Sources : ICG, UCDP, OMS, dossier de recherche du projet.",
+    "cfg": {
+      "proj": "aea", "extent": [[-18, -12], [52, 26]], "center": [17, 8], "grat": [10, 10],
+      "hatch": ["SDN", "COD"], "hatch2": ["MLI", "BFA", "NER", "SOM", "ETH", "NGA", "SSD"],
+      "chokeMax": 25, "chokeScale": 0.04,
+      "chokes": [{"name": "Bab el-Mandeb", "lon": 43.4, "lat": 12.6, "v": 4.2, "hit": true, "note": "La guerre du Yémen et la piraterie du golfe d'Aden menacent la porte sud de la mer Rouge."}],
+      "points": [
+        {"name": "Bamako", "lon": -8.0, "lat": 12.64, "note": "Blocus du carburant par le JNIM depuis septembre 2025, renforcé en avril 2026."},
+        {"name": "Khartoum", "lon": 32.53, "lat": 15.5, "note": "Reprise par l'armée soudanaise en mars 2025."},
+        {"name": "El Fasher", "lon": 25.35, "lat": 13.63, "dx": -7, "anchor": "end", "note": "Prise par les FSR en octobre 2025 ; plus de 60 000 civils tués selon l'UCDP."},
+        {"name": "Goma", "lon": 29.22, "lat": -1.68, "dx": -7, "anchor": "end", "note": "Tenue par le M23, comme Bukavu et Uvira."},
+        {"name": "Mongbwalu (Ituri)", "lon": 30.03, "lat": 1.95, "note": "Foyer initial de l'épidémie d'Ebola Bundibugyo, déclarée le 15 mai."},
+        {"name": "Assab", "lon": 42.74, "lat": 13.0, "dy": -8, "note": "Port érythréen revendiqué par l'Éthiopie comme accès à la mer."},
+        {"name": "Mekele", "lon": 39.47, "lat": 13.5, "dx": -7, "anchor": "end", "note": "Combats au Tigray en octobre et novembre 2026."},
+        {"name": "Mogadiscio", "lon": 45.34, "lat": 2.04, "note": "Conflit avec les Chebab."},
+        {"name": "Kinshasa", "lon": 15.27, "lat": -4.32, "dx": -7, "anchor": "end", "note": "Crise autour d'un référendum sur les limites de mandats."}
+      ],
+      "labels": [{"text": "Soudan", "lon": 30, "lat": 17}, {"text": "RD Congo", "lon": 23, "lat": -3}, {"text": "Mali", "lon": -2, "lat": 18}, {"text": "Éthiopie", "lon": 39.5, "lat": 8.5}, {"text": "Nigeria", "lon": 8, "lat": 9.5}, {"text": "Niger", "lon": 9.5, "lat": 17}, {"text": "Tchad", "lon": 18.5, "lat": 15.5}],
+      "water": [{"text": "Golfe de Guinée", "lon": 3, "lat": 1.5}, {"text": "Océan Indien", "lon": 48, "lat": -5}, {"text": "Mer Rouge", "lon": 38.5, "lat": 19.5}]
+    }
+  },
+  "sources": [
+    ["International Crisis Group, Seven Peace and Security Priorities for Africa in 2026", "https://www.crisisgroup.org/brf/africa/b209-seven-peace-and-security-priorities-africa-2026"],
+    ["IRC, The top 10 crises the world can't ignore in 2026", "https://www.rescue.org/eu/article/top-10-crises-world-cant-ignore-2026"],
+    ["Security Council Report, RDC, septembre 2026", "https://www.securitycouncilreport.org/monthly-forecast/2026-09/democratic-republic-of-the-congo-35.php"],
+    ["Brookings, Pulling Eritrea and Ethiopia back from the brink of war (12 novembre 2026)", "https://www.brookings.edu/articles/pulling-eritrea-and-ethiopia-back-from-the-brink-of-war/"],
+    ["Al Jazeera, rupture entre l'Éthiopie et l'Érythrée (2 octobre 2026)", "https://www.aljazeera.com/news/2026/10/2/ethiopia-eritrea-break-ties-does-the-conflict-risk-becoming-regional-war"],
+    ["Critical Threats, Ethiopia War Security Review (novembre 2026)", "https://www.criticalthreats.org/analysis/november-13-2026"]
+  ]
+}
+---
+<div class="essentiel">
+  <h2>L'essentiel</h2>
+  <ul>
+    <li>Le Soudan est coupé en deux et vit l'une des pires catastrophes humanitaires du monde.</li>
+    <li>Dans l'est de la RDC, le M23 progresse malgré les accords parrainés par Washington, et la pire épidémie d'Ebola de l'histoire du pays se propage sans vaccin homologué.</li>
+    <li>Au Sahel, le blocus de Bamako par le JNIM s'est installé dans la durée ; la Russie y escorte des convois plus qu'elle ne combat.</li>
+    <li>L'Éthiopie et l'Érythrée ont rompu leurs relations en octobre : la revendication éthiopienne sur le port d'Assab fait craindre une nouvelle guerre dans la Corne.</li>
+  </ul>
+</div>
+
+<h2>Soudan : la partition de fait</h2>
+<p>Depuis 2023, l'armée régulière et les Forces de soutien rapide (FSR) se disputent le pays. L'armée a repris Khartoum en mars 2025 et tient l'est et le centre ; les FSR ont pris El Fasher en octobre 2025, contrôlent le Darfour et l'ouest et ont installé un gouvernement rival. Le front reste actif au Kordofan. Selon l'Université d'Uppsala, la violence contre les civils a quintuplé en 2025, avec plus de 60 000 civils tués lors de la chute d'El Fasher [[ok]].</p>
+<p>Près de 34 millions de personnes, les deux tiers de la population, ont besoin d'aide ; 19,2 millions souffrent de faim aiguë, dont plus de 200 000 au bord de la famine [[nv]]. Les flux d'or financent les drones. La médiation du « Quad » (États-Unis, Arabie saoudite, Émirats, Égypte) est bloquée par la rivalité entre Riyad et Abou Dhabi, qui soutiennent des camps opposés. Le conflit déborde sur le Tchad, ajouté à la liste des urgences alimentaires par la FAO et le PAM.</p>
+
+<h2>RD Congo : guerre, minerais et Ebola</h2>
+<p>Le M23, soutenu par environ 4 000 soldats rwandais selon l'ONU, tient Goma, Bukavu et, depuis le 10 décembre 2025, Uvira, tombée six jours après la signature d'un accord de paix parrainé par Washington. L'ancien président Joseph Kabila a rejoint une coalition armée. La force de la SADC est partie ; le mandat de la MONUSCO court jusqu'au 20 décembre 2026, sur fond d'annonces de retrait et de blocages au Conseil de sécurité.</p>
+<p>Washington a lié la paix à un partenariat sur les minerais critiques : cession de la participation de Glencore à un fonds américain, permis d'exploration accordés à KoBold, quota d'exportation de cobalt [[nv]]. C'est l'exemple même d'une diplomatie transactionnelle qui n'a pas pacifié le terrain. À Kinshasa, la validation par la Cour constitutionnelle, le 29 juillet, d'une loi référendaire qui menace les limites de mandats a déclenché des manifestations en septembre.</p>
+
+<h3>La pire épidémie d'Ebola de l'histoire du pays</h3>
+<p>L'OMS a donné l'alerte le 5 mai sur une maladie inconnue en Ituri ; la 17e épidémie d'Ebola en RDC est déclarée le 15 mai, et le 17 mai l'OMS proclame une urgence de santé publique de portée internationale [[ok]]. Le virus est le Bundibugyo, contre lequel il n'existe ni vaccin ni traitement homologués. Au 24 novembre, l'OMS compte plus de 12 000 cas et 5 900 décès, sans préciser si les cas probables sont inclus [[nv]], ainsi qu'au moins 94 attaques contre les soignants. Des cas importés ont été signalés en Ouganda, en France et en Allemagne. L'OMS a recommandé en août l'usage d'urgence du vaccin Ervebo, conçu contre une autre souche, dont l'efficacité reste incertaine. Le plan de riposte souffre d'un déficit de 1,1 milliard de dollars. Voir <a href="{root}forces/climat-sante-migrations/">Climat, santé, migrations</a>.</p>
+
+<h2>Sahel : l'équilibre du blocus</h2>
+<p>Le JNIM, affilié à Al-Qaïda, a lancé le 3 septembre 2025 un blocus du carburant vers Bamako, renouvelé en « blocus total » le 28 avril 2026 [[ok]]. Le ministre malien de la Défense, Sadio Camara, a été tué lors de l'offensive d'avril. Plus de 300 camions-citernes ont été détruits ; le carburant arrive désormais sous escorte, jusqu'à cinq fois plus cher, et le port de Dakar a perdu 2,6 millions de dollars par mois au plus fort de la crise.</p>
+<p>L'Africa Corps russe, environ 1 000 hommes, escorte des convois au lieu de vaincre les djihadistes. Human Rights Watch lui attribue un massacre dans la région de Mopti. Le récit d'une Russie qui « remplacerait » la France s'effrite, mais aucune puissance occidentale ne revient. La Turquie livre des drones à la junte. Le scénario le plus probable, selon un think tank, est le maintien de l'équilibre entre blocus et escortes jusqu'en 2027. Environ 222 000 réfugiés sahéliens ont gagné les pays du golfe de Guinée, une hausse de 26 %.</p>
+
+<h2>Corne de l'Afrique : Assab, la mer et la guerre</h2>
+<p>Le Premier ministre éthiopien Abiy Ahmed répète que son pays, le plus peuplé des États sans littoral, a un droit d'accès souverain à la mer Rouge. Pour l'Érythrée d'Isaias Afwerki, cette revendication sur le port d'Assab, à quelques dizaines de kilomètres de la frontière, est une menace existentielle. L'alliance nouée contre le Tigray en 2020-2022 s'est défaite après l'accord de Pretoria.</p>
+<p>Les deux pays ont rompu leurs relations début octobre 2026 [[new]] ; ils ont failli s'affronter dans le mois. L'Érythrée a saisi le Conseil de sécurité le 10 octobre. Des combats ont opposé l'armée fédérale aux forces tigréennes, repoussées vers la frontière érythréenne. Mi-novembre, l'Érythrée renforçait ses positions le long de la route d'Assab et l'Éthiopie déplaçait de l'armement lourd vers la frontière, selon des observateurs de conflits. Des heurts sont signalés près de Badme. Cinq sénateurs démocrates américains ont demandé à Washington de ne jamais offrir Assab à l'Éthiopie dans une médiation. Une guerre entre ces deux pays s'ajouterait à celles du Soudan et du Yémen, sur les deux rives de la mer Rouge.</p>
+<p>En <strong>Somalie</strong>, le conflit avec les Chebab se poursuit, et le projet de base israélienne au Somaliland, évoqué dans la presse, inquiète l'Union africaine. Plus de 110 000 migrants ont traversé vers le Yémen en sept mois en 2026.</p>
+
+<h2>Nigeria et golfe de Guinée</h2>
+<p>Le nord du Nigeria reste frappé par les violences djihadistes et criminelles (629 morts recensés en novembre par un outil de suivi, à prendre comme ordre de grandeur [[nv]]). L'Afrique australe, le couloir sec centraméricain et le Tchad rejoignent en 2026 la liste des urgences alimentaires de la FAO et du PAM, sous l'effet d'El Niño. Plusieurs pays d'Afrique de l'Ouest, dont le Sénégal, la Gambie et le Maroc, sont aussi les points de départ de la route atlantique vers les Canaries, qui a brusquement repris en octobre.</p>
+
+<h2>Lecture géopolitique</h2>
+<p>Le <a href="{root}apprendre/biais/">piège territorial</a> est particulièrement trompeur en Afrique : les frontières dessinées sur la carte ne disent rien de qui contrôle Uvira, la route de Bamako ou le Darfour. Il faut lire en couches superposées : les ressources (or, cobalt, coltan), les groupes armés, les parrains extérieurs (Rwanda, Émirats, Russie, Turquie, États-Unis) et les populations déplacées. L'Afrique pèse aussi par les détroits : une guerre entre l'Éthiopie et l'Érythrée menacerait Bab el-Mandeb, déjà déserté par une partie du commerce mondial.</p>
+
+<h2>À surveiller</h2>
+<div class="watch"><dl>
+  <dt>20 décembre</dt><dd>Renouvellement ou non du mandat de la MONUSCO.</dd>
+  <dt>Hiver</dt><dd>Incident armé le long de la route d'Assab ; médiation régionale ou américaine.</dd>
+  <dt>Février 2027</dt><dd>Réexamen probable de l'urgence sanitaire Ebola par l'OMS.</dd>
+  <dt>Mai 2027</dt><dd>Fin du plan continental OMS-Africa CDC contre Ebola.</dd>
+</dl></div>

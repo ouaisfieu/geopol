@@ -1,0 +1,40 @@
+---
+{
+  "title": "Atlas à calques",
+  "short": "Atlas",
+  "section": "outils",
+  "layout": "wide",
+  "scripts": ["maps"],
+  "description": "Un atlas interactif du monde au 1er décembre 2026 : guerres et conflits, détroits et pétrole, BRICS, OTAN, arsenaux nucléaires, budgets militaires, élections. Cliquez sur un pays pour sa fiche.",
+  "dek": "Sept calques pour lire le monde de décembre 2026 sous des angles différents. Superposez-les mentalement : c'est aux intersections que naissent les tensions. Cliquez sur un pays pour afficher sa fiche, ou survolez-le pour son nom."
+}
+---
+<div class="layers" role="group" aria-label="Choisir un calque">
+  <button type="button" class="chip" data-layer="conflits" aria-pressed="true">Guerres et conflits</button>
+  <button type="button" class="chip" data-layer="detroits" aria-pressed="false">Détroits et pétrole</button>
+  <button type="button" class="chip" data-layer="otan" aria-pressed="false">OTAN</button>
+  <button type="button" class="chip" data-layer="brics" aria-pressed="false">BRICS</button>
+  <button type="button" class="chip" data-layer="nucleaire" aria-pressed="false">Arsenaux nucléaires</button>
+  <button type="button" class="chip" data-layer="depenses" aria-pressed="false">Budgets militaires</button>
+  <button type="button" class="chip" data-layer="elections" aria-pressed="false">Élections 2026</button>
+</div>
+<p class="prose-w" id="atlas-intro" aria-live="polite"></p>
+<div class="atlas-wrap">
+  <figure class="plate" id="atlas-plate">
+    <div class="plate-inner"><div class="plate-map wide" aria-label="Carte du monde interactive"><noscript><p class="noscript-note">L'atlas nécessite JavaScript. Les mêmes informations figurent dans les chapitres <a href="../monde/">Le monde</a> et <a href="../forces/">Forces de fond</a>.</p></noscript></div></div>
+    <figcaption class="plate-cap">
+      <span id="atlas-caption"><span class="t">Atlas</span></span>
+      <ul class="legend" id="atlas-legend"></ul>
+      <span class="src" id="atlas-src"></span>
+    </figcaption>
+  </figure>
+  <aside class="panel" id="atlas-panel" aria-live="polite">
+    <h2>Fiche pays</h2>
+    <p class="muted">Cliquez sur un pays de la carte pour afficher ce qu'il faut savoir à son sujet en décembre 2026, avec un lien vers le chapitre correspondant.</p>
+  </aside>
+</div>
+<div class="prose-w">
+<h2>Comment lire ces cartes</h2>
+<p>Les calques suivent les conventions de la sémiologie graphique : <b>hachures</b> rouges pour les territoires en guerre, <b>cercles proportionnels</b> pour les flux et les stocks (leur surface est proportionnelle à la valeur), <b>aplats</b> pour l'appartenance à une alliance ou à un groupe. La projection est Equal Earth, qui respecte les surfaces. Le <a href="{root}apprendre/methode/">module 4 du cours</a> explique ces choix.</p>
+<p>Une carte simplifie toujours. Un pays hachuré n'est pas en guerre sur tout son territoire ; un aplat « membre de l'OTAN » ne dit rien du niveau d'engagement de chacun. Les sources figurent sous chaque calque.</p>
+</div>

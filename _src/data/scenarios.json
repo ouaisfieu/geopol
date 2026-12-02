@@ -1,0 +1,28 @@
+{
+  "scenarios": [
+    {"k": "c", "name": "Gel armé", "p": 55,
+     "text": "Loi budgétaire de court terme à Washington, trêve sino-américaine reconduite, Ormuz à moitié rouvert par les contournements, Brent entre 80 et 100 dollars. On parle de cessez-le-feu en Ukraine sans accord de fond avant le printemps. Les droits de 15 % sur les biens européens s'alignent sur l'accord de 2025.",
+     "indicators": [
+       {"t": "Le Congrès vote une loi de financement provisoire sans clause sur l'Iran", "w": 12},
+       {"t": "Pékin et Washington prolongent la trêve avant le 10 janvier", "w": 10},
+       {"t": "Un nouveau round de pourparlers sur l'Ukraine est annoncé sans percée", "w": 8},
+       {"t": "Les flux par Ormuz restent autour de la moitié du niveau d'avant-guerre", "w": 8}
+     ]},
+    {"k": "o", "name": "Désescalade négociée", "p": 20,
+     "text": "Un accord entre l'Iran et les États-Unis organise le transit par Ormuz et lève le blocus. Cessez-le-feu ukrainien sur la ligne de contact avec garanties européennes. Le Brent passe sous 80 dollars, la BCE respire, la Section 301 est suspendue après négociation avec l'UE.",
+     "indicators": [
+       {"t": "La médiation pakistanaise reprend entre Téhéran et Washington", "w": 14},
+       {"t": "Le G20 de Miami réunit Trump, Poutine et Zelensky", "w": 12},
+       {"t": "Le blocus naval des ports iraniens est levé", "w": 16},
+       {"t": "Le Brent passe durablement sous 80 dollars", "w": 8}
+     ]},
+    {"k": "p", "name": "Double escalade", "p": 25,
+     "text": "Reprise des frappes contre l'Iran, fermeture totale d'Ormuz, Brent au-dessus de 120 dollars. Shutdown prolongé aux États-Unis, offensive russe d'hiver après l'échec des pourparlers, droits américains en vigueur et riposte européenne, retrait partiel de troupes américaines d'Europe.",
+     "indicators": [
+       {"t": "Un navire escorté par l'US Navy est attaqué", "w": 16},
+       {"t": "La revue de posture Hegseth annonce des retraits d'Europe", "w": 10},
+       {"t": "Le round tripartite sur l'Ukraine échoue publiquement", "w": 8},
+       {"t": "Le gouvernement fédéral américain est fermé après le 11 décembre", "w": 8}
+     ]}
+  ]
+}

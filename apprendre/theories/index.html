@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 2. Les grandes théories, de la mer au discours | Géopol</title>
+<meta name="description" content="Mahan et la puissance maritime, Mackinder et le Heartland, Spykman et le Rimland, Brzezinski, les stratégies territoriales récurrentes, puis la géopolitique critique d&#x27;Ó Tuathail et d&#x27;Agnew et le piège territorial. Avec une carte interactive.">
+<link rel="canonical" href="https://ouaisfieu.github.io/geopol/apprendre/theories/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Géopol">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:title" content="Module 2. Les grandes théories, de la mer au discours">
+<meta property="og:description" content="Mahan et la puissance maritime, Mackinder et le Heartland, Spykman et le Rimland, Brzezinski, les stratégies territoriales récurrentes, puis la géopolitique critique d&#x27;Ó Tuathail et d&#x27;Agnew et le piège territorial. Avec une carte interactive.">
+<meta property="og:url" content="https://ouaisfieu.github.io/geopol/apprendre/theories/">
+<meta property="og:image" content="https://ouaisfieu.github.io/geopol/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E2EAE8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1B23" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/source-serif-4-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>try{var t=localStorage.getItem('geopol-theme');if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script src="../../assets/vendor/d3.min.js" defer></script>
+<script src="../../assets/vendor/d3-geo-projection.min.js" defer></script>
+<script src="../../assets/vendor/topojson-client.min.js" defer></script>
+<script src="../../assets/js/site.js" defer></script>
+<script src="../../assets/js/maps.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://ouaisfieu.github.io/geopol/#site", "name": "Géopol", "url": "https://ouaisfieu.github.io/geopol/", "inLanguage": "fr", "description": "Atlas critique de la géopolitique mondiale au 1er décembre 2026, avec un regard belge.", "potentialAction": {"@type": "SearchAction", "target": "https://ouaisfieu.github.io/geopol/recherche/?q={q}", "query-input": "required name=q"}}, {"@type": "Article", "headline": "Module 2. Les grandes théories, de la mer au discours", "description": "Mahan et la puissance maritime, Mackinder et le Heartland, Spykman et le Rimland, Brzezinski, les stratégies territoriales récurrentes, puis la géopolitique critique d'Ó Tuathail et d'Agnew et le piège territorial. Avec une carte interactive.", "url": "https://ouaisfieu.github.io/geopol/apprendre/theories/", "inLanguage": "fr", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Claude (Anthropic)"}, "isPartOf": {"@id": "https://ouaisfieu.github.io/geopol/#site"}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Géopol", "item": "https://ouaisfieu.github.io/geopol/"}, {"@type": "ListItem", "position": 2, "name": "Apprendre", "item": "https://ouaisfieu.github.io/geopol/apprendre/"}, {"@type": "ListItem", "position": 3, "name": "2. Les grandes théories", "item": "https://ouaisfieu.github.io/geopol/apprendre/theories/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="../../" aria-label="Géopol, accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="16" cy="16" rx="6" ry="13.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 12h26.8M2.6 20h26.8" stroke="currentColor" stroke-width="1.4"/><path d="M16 2.5v27" stroke="currentColor" stroke-width="1.4"/><circle cx="20.6" cy="10.4" r="2.6" fill="var(--fire)"/></svg><b>Géopol</b></a>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="../../monde/">Le monde</a><a href="../../forces/">Forces de fond</a><a href="../../belgique/">Belgique</a><a href="../../apprendre/" class="is-section">Apprendre</a><a href="../../atlas/">Atlas</a><a href="../../agenda/">Agenda</a><a href="../../verification/">Vérifier</a></nav>
+<div class="head-tools">
+<form class="search-mini" id="search-mini" action="../../recherche/" role="search"><label class="sr-only" for="q-mini">Rechercher dans le site</label><input id="q-mini" name="q" type="search" placeholder="Rechercher" autocomplete="off"></form>
+<button class="icon-btn" id="theme-btn" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+<button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+</div></div></header>
+<main id="contenu" class="wrap"><nav class="crumbs" aria-label="Fil d'Ariane"><ol><li><a href="../../">Accueil</a></li><li><a href="../../apprendre/">Apprendre</a></li><li aria-current="page">2. Les grandes théories</li></ol></nav><header class="page-head"><h1>Module 2. Les grandes théories, de la mer au discours</h1><p class="chapo">Les premiers théoriciens ont cherché des lois planétaires dans l'opposition entre puissances de la mer et puissances de la terre. Leurs cartes ont inspiré des stratégies réelles, de l'endiguement de l'URSS aux rivalités d'aujourd'hui. À partir des années 1990, un courant critique a montré que ces cartes étaient aussi des discours.</p><span class="stamp">État au 1er décembre 2026, mis à jour le 2 décembre 2026</span></header><div class="layout"><aside class="cartouche" aria-label="Repères et sommaire"><section><h2>Repères</h2><div class="figs"><div class="fig"><span class="v">1890</span><span class="l">Mahan publie L'Influence de la puissance maritime sur l'histoire</span></div><div class="fig"><span class="v">1904</span><span class="l">Mackinder décrit le « pivot géographique de l'histoire »</span></div><div class="fig"><span class="v">1944</span><span class="l">Spykman oppose le Rimland au Heartland</span></div><div class="fig"><span class="v">1996</span><span class="l">Ó Tuathail publie Critical Geopolitics</span></div></div></section><section class="toc-block"><h2>Dans cette page</h2><ol class="toc"><li><a href="#a-retenir">À retenir</a></li><li><a href="#la-mer-contre-la-terre">La mer contre la terre</a></li><li><a href="#mackinder-et-le-heartland">Mackinder et le Heartland</a></li><li><a href="#spykman-et-le-rimland">Spykman et le Rimland</a></li><li><a href="#des-strategies-qui-reviennent">Des stratégies qui reviennent</a></li><li><a href="#la-revolution-critique">La révolution critique</a></li><li><a href="#pour-s-exercer">Pour s&#x27;exercer</a></li><li><a href="#sources-de-la-page">Sources principales</a></li></ol></section></aside><div class="prose"><div class="essentiel">
+  <h2 id="a-retenir">À retenir</h2>
+  <ul>
+    <li>La géopolitique classique oppose <strong>puissances maritimes</strong> et <strong>puissances continentales</strong>.</li>
+    <li>Mackinder place le cœur de la puissance mondiale dans le <strong>Heartland</strong> eurasiatique ; Spykman lui oppose le <strong>Rimland</strong>, la ceinture littorale de l'Eurasie.</li>
+    <li>La <strong>géopolitique critique</strong> montre que les cartes et les étiquettes (« axe du mal », « rideau de fer ») sont des constructions politiques, et met en garde contre le <strong>piège territorial</strong>.</li>
+  </ul>
+</div>
+
+<h2 id="la-mer-contre-la-terre">La mer contre la terre</h2>
+<p>Entre la fin du XIXe et le milieu du XXe siècle, une première génération de théoriciens cherche des lois planétaires. Leur opposition centrale est celle des <strong>thalassocraties</strong>, puissances qui tirent leur force du commerce maritime, et des puissances continentales. L'histoire en fournit des exemples : Venise et Gênes, puis le Royaume-Uni au XIXe siècle, ont prospéré en contournant les routes terrestres, appauvrissant au passage les foires de Champagne ou les routes caravanières d'Arabie.</p>
+<p>En 1890, l'officier de marine américain <strong>Alfred Thayer Mahan</strong> publie <i>L'Influence de la puissance maritime sur l'histoire</i>. Sa thèse : la maîtrise des mers conditionne la prospérité, la sécurité et l'influence d'un État. Le livre inspire la course aux flottes de guerre de la fin du XIXe siècle, notamment en Allemagne face à la Royal Navy. Il est encore lu aujourd'hui, notamment par les stratèges navals chinois.</p>
+
+<h2 id="mackinder-et-le-heartland">Mackinder et le Heartland</h2>
+<p>Le 25 janvier 1904, le géographe britannique <strong>Halford Mackinder</strong> répond à Mahan dans une conférence restée célèbre, « Le pivot géographique de l'histoire ». Les grandes explorations sont terminées, dit-il : le monde forme désormais un système clos, où tout basculement de puissance se répercute partout. Et le chemin de fer change la donne : il permet enfin aux puissances terrestres de rivaliser avec la mobilité des flottes.</p>
+<p>Mackinder découpe le globe autour de l'« Île mondiale » (Europe, Asie, Afrique). En son centre, une <strong>zone pivot</strong> inaccessible aux marines : le cœur de l'Eurasie, de la Volga à la Sibérie orientale. Autour, un croissant intérieur (Europe occidentale, Moyen-Orient, Inde, Chine), puis un croissant extérieur (îles Britanniques, Japon, Amériques, Australie). En 1919, il rebaptise la zone pivot <strong>Heartland</strong>, l'étend vers l'Europe orientale, et résume sa thèse en une formule célèbre : qui tient l'Europe orientale tient le Heartland ; qui tient le Heartland tient l'Île mondiale ; qui tient l'Île mondiale tient le monde.</p>
+
+<figure class="plate" id="theory-plate">
+  <div class="proj-bar">
+    <div class="seg" role="group" aria-label="Choisir une théorie">
+      <button type="button" data-theory="h1904" aria-pressed="true">Mackinder, 1904</button>
+      <button type="button" data-theory="h1919" aria-pressed="false">Mackinder, 1919</button>
+      <button type="button" data-theory="rim" aria-pressed="false">Spykman, 1944</button>
+    </div>
+    <p class="proj-note" id="theory-note" aria-live="polite"></p>
+  </div>
+  <div class="plate-inner"><div class="plate-map wide" aria-label="Carte de l'Eurasie montrant le Heartland de Mackinder et le Rimland de Spykman"><noscript><p class="noscript-note">Activez JavaScript pour afficher la carte. Le texte ci-dessus décrit les mêmes zones.</p></noscript></div></div>
+  <figcaption class="plate-cap">
+    <span class="t">Heartland et Rimland : deux lectures de l'Eurasie</span>
+    <ul class="legend"><li><span class="sw sw-zone-a"></span>Zone pivot ou Heartland</li><li><span class="sw sw-zone-b"></span>Rimland</li></ul>
+    <span class="src">Contours simplifiés et approximatifs, d'après Mackinder (1904, 1919) et Spykman (1944). Ces zones n'ont jamais eu de limites précises.</span>
+  </figcaption>
+  <script type="application/json">{
+    "extent": [[-15, -8], [150, 78]], "rotate": -65,
+    "views": {
+      "h1904": {
+        "note": "1904 : la « zone pivot » couvre le cœur de l'Eurasie, de la Volga à la Sibérie orientale, hors d'atteinte des flottes. Le Transsibérien, alors en voie d'achèvement, inquiète Mackinder.",
+        "zones": [{"coords": [[47, 48], [52, 41], [60, 37], [75, 38], [90, 43], [105, 46], [120, 48], [135, 54], [140, 70], [110, 77], [80, 76], [60, 70], [46, 66], [42, 56], [47, 48]], "color": "var(--amber)"}],
+        "labels": [{"text": "Zone pivot", "lon": 90, "lat": 60}]
+      },
+      "h1919": {
+        "note": "1919 : le Heartland s'étend vers l'Europe orientale et les hauts plateaux d'Asie. D'où la célèbre formule : qui tient l'Europe orientale tient le Heartland.",
+        "zones": [{"coords": [[18, 46], [30, 42], [45, 40], [55, 36], [70, 31], [90, 29], [105, 34], [120, 42], [135, 50], [142, 70], [110, 78], [80, 77], [50, 71], [30, 70], [21, 60], [16, 52], [18, 46]], "color": "var(--amber)"}],
+        "labels": [{"text": "Heartland", "lon": 85, "lat": 58}, {"text": "Europe orientale", "lon": 28, "lat": 52}]
+      },
+      "rim": {
+        "note": "1944 : pour Spykman, la clé est l'anneau littoral de l'Eurasie, le Rimland, qui concentre population, industrie et accès aux océans. Cette lecture inspirera l'endiguement de l'URSS pendant la guerre froide.",
+        "zones": [
+          {"coords": [[18, 46], [30, 42], [45, 40], [55, 36], [70, 31], [90, 29], [105, 34], [120, 42], [135, 50], [142, 70], [110, 78], [80, 77], [50, 71], [30, 70], [21, 60], [16, 52], [18, 46]], "color": "var(--amber)"},
+          {"coords": [[-10, 36], [16, 37], [27, 40], [18, 46], [16, 52], [21, 60], [25, 70], [15, 69], [5, 62], [-6, 54], [-10, 44], [-10, 36]], "color": "var(--route)"},
+          {"coords": [[27, 40], [45, 40], [55, 36], [62, 30], [60, 22], [52, 16], [44, 12], [36, 22], [32, 31], [27, 36], [27, 40]], "color": "var(--route)"},
+          {"coords": [[62, 30], [70, 31], [90, 29], [96, 22], [90, 10], [80, 6], [70, 18], [62, 24], [62, 30]], "color": "var(--route)"},
+          {"coords": [[96, 22], [105, 34], [120, 42], [135, 50], [142, 46], [132, 33], [122, 20], [110, 2], [100, -4], [94, 6], [96, 22]], "color": "var(--route)"}
+        ],
+        "labels": [{"text": "Heartland", "lon": 85, "lat": 58}, {"text": "Rimland", "lon": 4, "lat": 49}, {"text": "Rimland", "lon": 112, "lat": 27}]
+      }
+    }
+  }</script>
+</figure>
+
+<h2 id="spykman-et-le-rimland">Spykman et le Rimland</h2>
+<p>En 1942 puis en 1944, le professeur américain <strong>Nicholas Spykman</strong> retourne la thèse de Mackinder. Le Heartland est surestimé, objecte-t-il : climat extrême, peu de terres cultivables, distances immenses. La vraie richesse se trouve sur la ceinture littorale de l'Eurasie, qu'il baptise <strong>Rimland</strong> : c'est là que vivent la majorité des humains, que se concentrent l'industrie et une grande partie du pétrole, et que s'ouvre l'accès aux océans. Sa contre-formule : qui contrôle le Rimland domine l'Eurasie ; qui domine l'Eurasie contrôle les destinées du monde.</p>
+<p>Cette lecture inspire directement la stratégie américaine d'<strong>endiguement</strong> de l'URSS pendant la guerre froide : alliances et bases tout autour de l'Eurasie, de l'OTAN au Japon. Dans les années 1990, <strong>Zbigniew Brzezinski</strong> la prolonge avec son « Grand Échiquier » : empêcher toute puissance rivale d'unifier l'Eurasie.</p>
+
+<h2 id="des-strategies-qui-reviennent">Des stratégies qui reviennent</h2>
+<p>À côté de ces grands modèles, l'histoire montre des stratégies territoriales récurrentes, bien antérieures au mot « géopolitique » :</p>
+<ul>
+  <li>Le <strong>glacis</strong> : créer des zones tampons pour éloigner la menace du centre du pouvoir, de l'Égypte ancienne aux marches carolingiennes. L'argument russe sur l'Ukraine en relève.</li>
+  <li>La <strong>vassalisation</strong> : laisser une autonomie formelle aux territoires soumis, sur le modèle de l'Empire perse achéménide.</li>
+  <li>Le <strong>contrôle des passages</strong> : cols, fleuves, détroits. Le blocus d'<a href="../../forces/energie-detroits/">Ormuz</a> en 2026 en est la version contemporaine.</li>
+</ul>
+<p>Les théoriciens classiques n'avaient anticipé ni les missiles, ni les drones, ni la finance mondialisée, ni les câbles sous-marins. Pourtant, les grands foyers de tension de 2026 recoupent encore étonnamment leurs cartes : l'Ukraine sur le seuil du Heartland, le Moyen-Orient et Taïwan sur le Rimland. Aucun des deux modèles ne suffit à les expliquer, mais ils restent des grilles de lecture utiles.</p>
+
+<h2 id="la-revolution-critique">La révolution critique</h2>
+<p>À partir des années 1990, un courant anglophone bouscule cet héritage : la <strong>géopolitique critique</strong>, portée par Gearóid Ó Tuathail (Gerard Toal), John Agnew et Simon Dalby. Nourris de constructivisme et d'approches postcoloniales et féministes, ces chercheurs refusent le regard surplombant des stratèges classiques, cet « œil olympien » qui prétend voir le monde d'en haut, objectivement, alors qu'il justifie souvent l'expansion de son propre État.</p>
+<p>Pour eux, l'espace mondial n'est pas une réalité qu'on enregistre : il est <em>écrit</em>. Dirigeants, conseillers et centres de réflexion produisent des étiquettes spatiales, « rideau de fer », « Tiers Monde », « axe du mal », qui tracent une frontière entre un « nous » et une menace extérieure. Analyser la géopolitique, c'est aussi analyser ces discours.</p>
+<p>John Agnew met en garde contre le <strong>piège territorial</strong> : traiter les États de la carte comme des contenants fixes et homogènes, en oubliant les luttes, les violences et les mythes qui ont fabriqué leurs frontières, et les acteurs qui en contestent le contrôle. Les géographes féministes ont prolongé ce regard jusqu'à l'échelle du quotidien et des corps.</p>
+
+<div class="table-scroll"><table>
+  <thead><tr><th>Courant</th><th>Période</th><th>Idée centrale</th><th>Regard sur la carte</th></tr></thead>
+  <tbody>
+    <tr><td>Classique (Mahan, Mackinder, Spykman, Haushofer)</td><td>Fin XIXe – milieu XXe siècle</td><td>Océans, reliefs et masses continentales structurent les rivalités de puissance</td><td>Un échiquier matériel où l'on conquiert ou contient des zones pivots</td></tr>
+    <tr><td>École française (Lacoste, Hérodote)</td><td>Fin des années 1970</td><td>Toute rivalité sur un territoire mobilise plusieurs échelles et des représentations contradictoires</td><td>Un outil de pouvoir à analyser, en croisant terrain, histoire et récits</td></tr>
+    <tr><td>Critique (Ó Tuathail, Agnew, Dalby)</td><td>Années 1990</td><td>La géopolitique est une pratique discursive qui fabrique identités et menaces</td><td>Une construction politique à déconstruire</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="pour-s-exercer">Pour s'exercer</h2>
+<div class="callout">
+  <p>Relevez dans un discours politique récent une expression qui découpe le monde : « Sud global », « monde libre », « axe », « pays sûrs ». Qui l'a forgée ? Qui inclut-elle et qui exclut-elle ? Quelle action justifie-t-elle ? Vous venez de faire de la géopolitique critique.</p>
+</div>
+<h2 id="sources-de-la-page">Sources principales</h2><ul class="sources"><li><a href="https://ojs.elte.hu/jesz/article/download/5530/4477/11894" rel="noopener">Halford Mackinder, « The Geographical Pivot of History », 1904 (présentation)</a></li><li><a href="https://www.researchgate.net/publication/367691440_Heartland_Rimland_and_the_Grand_Chessboard_Deciphering_the_Great_Power_Politics_in_Central_Asia" rel="noopener">Heartland, Rimland and the Grand Chessboard (ResearchGate)</a></li><li><a href="https://criticalgeopolitics.com/wp-content/uploads/2011/01/toaldalby_rethinkinggeopoliticsintro_1998.pdf" rel="noopener">Gearóid Ó Tuathail et Simon Dalby, Rethinking Geopolitics (introduction)</a></li><li><a href="https://fr.wikipedia.org/wiki/G%C3%A9opolitique" rel="noopener">Wikipédia, Géopolitique</a></li></ul><nav class="pager" aria-label="Pages voisines"><a class="prev" href="../../apprendre/definitions/"><span>Précédent</span><b>1. Définitions et histoire</b></a><a class="next" href="../../apprendre/acteurs/"><span>Suivant</span><b>3. Les acteurs</b></a></nav></div></div></main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<section><h2>Le monde</h2><ul>
+<li><a href="../../monde/moyen-orient/">Moyen-Orient et Ormuz</a></li><li><a href="../../monde/europe-ukraine/">Europe et Ukraine</a></li>
+<li><a href="../../monde/etats-unis/">États-Unis</a></li><li><a href="../../monde/indo-pacifique/">Indo-Pacifique</a></li>
+<li><a href="../../monde/afrique/">Afrique</a></li><li><a href="../../monde/ameriques/">Amériques</a></li></ul></section>
+<section><h2>Forces de fond</h2><ul>
+<li><a href="../../forces/energie-detroits/">Énergie et détroits</a></li><li><a href="../../forces/nucleaire-armement/">Nucléaire et réarmement</a></li>
+<li><a href="../../forces/economie-commerce/">Économie et commerce</a></li><li><a href="../../forces/technologie/">Technologie et IA</a></li>
+<li><a href="../../forces/climat-sante-migrations/">Climat, santé, migrations</a></li><li><a href="../../forces/democratie-elections/">Démocratie et élections</a></li></ul></section>
+<section><h2>Outils</h2><ul>
+<li><a href="../../atlas/">Atlas à calques</a></li><li><a href="../../chiffres/">Chiffres clés</a></li><li><a href="../../agenda/">Agenda des échéances</a></li>
+<li><a href="../../chronologie/">Chronologie 2026</a></li><li><a href="../../scenarios/">Scénarios 2027</a></li><li><a href="../../quiz/">Quiz</a></li><li><a href="../../glossaire/">Glossaire</a></li></ul></section>
+<section><h2>Le site</h2><ul>
+<li><a href="../../belgique/">La Belgique dans le monde</a></li><li><a href="../../apprendre/">Cours d'introduction</a></li>
+<li><a href="../../verification/">Ce qui est vérifié</a></li><li><a href="../../sources/">Sources</a></li>
+<li><a href="../../a-propos/">À propos et méthode</a></li><li><a href="../../plan-du-site/">Plan du site</a></li></ul></section>
+</div>
+<p class="foot-note">État du monde arrêté au 1er décembre 2026, mis à jour le 2 décembre 2026. Textes rédigés par Claude (Anthropic) à partir d'un dossier de recherche et de sources publiques, sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>. Fonds de carte Natural Earth via world-atlas. Les chiffres provisoires sont signalés comme tels.</p>
+</div></footer>
+</body></html>

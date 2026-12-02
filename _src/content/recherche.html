@@ -1,0 +1,19 @@
+---
+{
+  "title": "Rechercher dans l'atlas",
+  "short": "Recherche",
+  "section": "site",
+  "scripts": ["tools"],
+  "noindex": true,
+  "description": "Recherche plein texte dans toutes les pages et le glossaire de Géopol.",
+  "dek": "Cherchez un pays, une notion, un acteur ou un chiffre dans toutes les pages du site et dans le glossaire."
+}
+---
+<form class="toolbar" id="search-form" role="search" action="./">
+  <label for="q-big">Rechercher</label>
+  <input class="input" id="q-big" name="q" type="search" placeholder="Ormuz, Euroclear, Heartland…" autocomplete="off">
+  <button class="btn" type="submit">Chercher</button>
+</form>
+<p id="search-status" role="status" aria-live="polite"></p>
+<ol class="results" id="results"></ol>
+<noscript><p class="noscript-note">La recherche nécessite JavaScript. Le <a href="../plan-du-site/">plan du site</a> liste toutes les pages.</p></noscript>

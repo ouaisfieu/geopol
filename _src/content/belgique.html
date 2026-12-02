@@ -1,0 +1,137 @@
+---
+{
+  "title": "La Belgique dans le monde : un petit pays au centre des réseaux",
+  "short": "La Belgique dans le monde",
+  "section": "belgique",
+  "scripts": ["maps"],
+  "description": "Euroclear et les avoirs russes, Anvers face aux droits de douane américains, le GNL de Zeebrugge et l'île Princesse-Élisabeth, l'effort de défense, imec, le Rwanda et la Cour internationale de justice : la Belgique vue comme un nœud géopolitique.",
+  "dek": "La Belgique pèse peu en territoire et en population, mais beaucoup en réseaux : elle accueille l'UE et l'OTAN, garde l'essentiel des avoirs russes gelés, et voit passer par Anvers une part du commerce européen. Ce qui en fait un pays exposé aux chocs mondiaux, à un moment où son propre gouvernement vacille.",
+  "figs": [
+    {"v": "204 Md€", "l": "d'avoirs russes immobilisés chez Euroclear, à Bruxelles, fin septembre 2026", "st": "ok"},
+    {"v": "2 %", "l": "du PIB pour la défense, maintenu jusqu'en 2029 ; l'OTAN vise 3,5 % d'ici 2035", "st": "ok"},
+    {"v": "15 %", "l": "de droits proposés par Washington sur les biens européens, pas encore en vigueur", "st": "nu"},
+    {"v": "18 mois", "l": "de rupture diplomatique avec le Rwanda, close le 22 septembre 2026", "st": "ok"}
+  ],
+  "plate": {
+    "title": "Les fils du monde qui passent par Bruxelles",
+    "alt": "Carte du monde centrée sur l'Europe, avec des lignes reliant Bruxelles à Washington, Moscou, Ras Laffan au Qatar, Kigali, Kinshasa et Hsinchu à Taïwan.",
+    "cls": "wide",
+    "legend": [["sw-line", "Commerce et technologie"], ["sw-line-fire", "Confrontation juridique et financière"], ["sw-line-amber", "Énergie et Grands Lacs"], ["sw-sq", "Bruxelles"]],
+    "src": "Sources : Euroclear (résultats sur neuf mois, 30 octobre 2026), USTR, Fluxys, ministère belge des Affaires étrangères. Survoler les points pour le détail.",
+    "cfg": {
+      "res": "110m", "extent": [[-92, -14], [134, 62]], "grat": [20, 20],
+      "focus": ["BEL"],
+      "arcs": [
+        {"from": [4.35, 50.85], "to": [-77.04, 38.9]},
+        {"from": [4.35, 50.85], "to": [120.97, 24.8]},
+        {"from": [4.35, 50.85], "to": [37.62, 55.75], "cls": "fire"},
+        {"from": [4.35, 50.85], "to": [51.53, 25.9], "cls": "amber"},
+        {"from": [4.35, 50.85], "to": [30.06, -1.95], "cls": "amber", "dash": true},
+        {"from": [4.35, 50.85], "to": [15.3, -4.32], "cls": "amber", "dash": true}
+      ],
+      "points": [
+        {"name": "Bruxelles", "lon": 4.35, "lat": 50.85, "kind": "sq", "dx": -8, "anchor": "end", "note": "Siège de l'UE et de l'OTAN, et d'Euroclear, le dépositaire où dort l'essentiel des avoirs russes gelés dans l'UE."},
+        {"name": "Washington", "lon": -77.04, "lat": 38.9, "note": "Propose 15 % de droits sur les biens européens (Section 301, 25 novembre). Lie sa présence militaire en Europe à l'effort de chaque allié."},
+        {"name": "Moscou", "lon": 37.62, "lat": 55.75, "note": "La justice russe a condamné Euroclear à plus de 18 000 milliards de roubles et promet une « réponse douloureuse » à toute saisie."},
+        {"name": "Ras Laffan", "lon": 51.53, "lat": 25.9, "dy": 14, "note": "Le Qatar, client de long terme du terminal de Zeebrugge, exporte son GNL par le détroit d'Ormuz, aujourd'hui perturbé."},
+        {"name": "Kigali", "lon": 30.06, "lat": -1.95, "note": "Relations diplomatiques rompues par le Rwanda le 17 mars 2025, rétablies le 22 septembre 2026 avec l'aide du Qatar."},
+        {"name": "Kinshasa", "lon": 15.3, "lat": -4.32, "dx": -8, "anchor": "end", "note": "La Belgique défend l'intégrité territoriale de la RDC face au M23 soutenu par Kigali."},
+        {"name": "Hsinchu", "lon": 120.97, "lat": 24.8, "dx": -8, "anchor": "end", "note": "Siège de TSMC, partenaire de l'imec de Louvain dans la recherche sur les puces les plus fines."}
+      ]
+    }
+  },
+  "plates": {
+    "noeuds": {
+      "title": "Les nœuds stratégiques du territoire belge",
+      "alt": "Carte du Benelux montrant les sites stratégiques belges : institutions à Bruxelles et Mons, base de Kleine-Brogel, ports d'Anvers et Zeebrugge, centrales de Doel et Tihange, île énergétique en mer du Nord, imec à Louvain, Redu, Ostende et Den Helder.",
+      "cls": "square",
+      "legend": [["sw-sq", "Défense et institutions"], ["sw-star", "Armes nucléaires américaines (non confirmé officiellement)"], ["sw-pt-a", "Commerce, énergie, technologie"], ["sw-pt-c", "Centrales nucléaires prolongées"]],
+      "src": "Sources : OTAN, Elia, Engie, imec, ESA, Défense belge. Position de l'île Princesse-Élisabeth approximative.",
+      "cfg": {
+        "res": "benelux", "proj": "aea", "extent": [[2.35, 49.5], [6.35, 53.05]], "grat": [1, 1],
+        "focus": ["BEL"],
+        "water": [{"text": "Mer du Nord", "lon": 3.2, "lat": 52.35}],
+        "labels": [{"text": "Pays-Bas", "lon": 5.75, "lat": 52.45}, {"text": "France", "lon": 3.3, "lat": 49.7}, {"text": "Allemagne", "lon": 6.05, "lat": 51.75}],
+        "points": [
+          {"name": "Bruxelles", "lon": 4.37, "lat": 50.85, "kind": "sq", "dx": -9, "anchor": "end", "note": "Institutions de l'UE, siège de l'OTAN à Evere, Euroclear (204 milliards d'euros d'avoirs russes)."},
+          {"name": "Mons (SHAPE)", "lon": 3.98, "lat": 50.5, "kind": "sq", "dx": -9, "anchor": "end", "note": "Quartier général des puissances alliées en Europe, commandement militaire de l'OTAN."},
+          {"name": "Kleine-Brogel", "lon": 5.47, "lat": 51.17, "kind": "star", "dx": 9, "note": "Base aérienne qui abriterait des bombes nucléaires américaines B61 dans le cadre du partage nucléaire de l'OTAN. Jamais confirmé officiellement."},
+          {"name": "Ostende", "lon": 2.92, "lat": 51.23, "kind": "sq", "dx": -9, "dy": 14, "anchor": "end", "note": "École de guerre des mines de l'OTAN (Eguermin), pôle belge de la coopération navale BeNeSam."},
+          {"name": "Den Helder", "lon": 4.76, "lat": 52.96, "kind": "sq", "note": "État-major naval belgo-néerlandais commun, sous l'« Amiral Benelux », depuis 1996."},
+          {"name": "Anvers", "lon": 4.4, "lat": 51.24, "color": "var(--route)", "dx": 9, "dy": -4, "note": "Deuxième port d'Europe, premier pôle pétrochimique européen, porte d'entrée de la cocaïne sud-américaine. Visé par les droits proposés par Washington."},
+          {"name": "Doel", "lon": 4.26, "lat": 51.32, "color": "var(--amber)", "dx": -9, "dy": -4, "anchor": "end", "note": "Réacteur Doel 4 prolongé jusqu'en 2035 par l'accord de 2025 entre l'État et Engie."},
+          {"name": "Zeebrugge", "lon": 3.2, "lat": 51.33, "color": "var(--route)", "dx": 9, "dy": -6, "note": "Terminal de gaz naturel liquéfié (Fluxys), dont le Qatar est un client de long terme. Port adapté à l'accueil militaire de l'OTAN."},
+          {"name": "Île Princesse-Élisabeth", "lon": 2.55, "lat": 51.6, "color": "var(--route)", "dx": 0, "dy": -10, "anchor": "start", "note": "Première île énergétique artificielle du monde, à 45 km des côtes : 3,5 GW d'éolien en mer, liaisons prévues vers le Royaume-Uni et le Danemark."},
+          {"name": "Tihange", "lon": 5.27, "lat": 50.53, "color": "var(--amber)", "dx": 9, "dy": 12, "note": "Réacteur Tihange 3 prolongé jusqu'en 2035."},
+          {"name": "Louvain (imec)", "lon": 4.7, "lat": 50.88, "color": "var(--route)", "dx": 9, "dy": -6, "note": "Centre de recherche en microélectronique de référence mondiale, partenaire d'ASML, TSMC, Intel et Rapidus."},
+          {"name": "Herstal", "lon": 5.63, "lat": 50.67, "color": "var(--route)", "dx": 9, "note": "FN Herstal, armurier de premier plan, fournit les tourelleaux des blindés franco-belges."},
+          {"name": "Redu", "lon": 5.15, "lat": 50.0, "color": "var(--route)", "dx": 9, "note": "Centre de l'Agence spatiale européenne chargé de la cybersécurité des constellations européennes."}
+        ]
+      }
+    }
+  },
+  "sources": [
+    ["Euroclear, résultats sur neuf mois (30 octobre 2026)", "https://www.euroclear.com/newsandinsights/en/press.html"],
+    ["Al Jazeera, la Belgique et le Rwanda rétablissent leurs relations (23 septembre 2026)", "https://www.aljazeera.com/news/2026/9/23/qatar-says-no-alternative-to-diplomacy-as-belgium-and-rwanda-restore-ties"],
+    ["Institut Egmont, Re-Empowering Belgian Foreign Policy", "https://egmontinstitute.be/re-empowering-belgian-foreign-policy/"],
+    ["Elia, île Princesse-Élisabeth", "https://www.elia.be/fr/infrastructure-et-projets/projets-infrastructure/ile-princesse-elisabeth"],
+    ["Nations unies, déclaration d'intervention de la Belgique devant la CIJ (décembre 2025)", "https://www.un.org/unispal/document/belgium-files-a-declaration-ic-23dec25/"],
+    ["IFRI, les F-35 belges et la protection nucléaire", "https://www.ifri.org/fr/presse-contenus-repris-sur-le-site/les-f-35-belges-au-coeur-dune-illusion-de-protection-nucleaire"]
+  ]
+}
+---
+<div class="essentiel">
+  <h2>L'essentiel</h2>
+  <ul>
+    <li>Le principal risque géopolitique pour la Belgique est financier et juridique : Euroclear garde 204 milliards d'euros d'avoirs russes, que plusieurs pays européens veulent mobiliser pour l'Ukraine.</li>
+    <li>Économie très ouverte, elle est en première ligne face aux droits de douane américains proposés et au choc d'Ormuz sur le gaz.</li>
+    <li>Son effort de défense reste à 2 % du PIB jusqu'en 2029, loin du nouvel objectif de l'OTAN, mais elle fait figure de modèle d'intégration militaire avec la France et les Pays-Bas.</li>
+    <li>Toutes ces décisions dépendent d'un gouvernement fédéral qui n'a toujours pas de budget pour 2027. Voir <a href="{root}belgique/politique/">la politique belge</a>.</li>
+  </ul>
+</div>
+
+<h2>Un pays hôte qui a perdu de l'influence</h2>
+<p>Bruxelles accueille les institutions de l'Union européenne, le siège politique de l'OTAN à Evere, et Mons le commandement militaire allié (SHAPE). Cette position donne à la Belgique un accès exceptionnel, mais l'a longtemps dispensée d'une diplomatie propre. Son réseau est passé de 131 postes diplomatiques en 2006 à 115, et les réformes de l'État ont confié le commerce extérieur et une partie de la coopération aux Régions et Communautés. Résultat : une politique étrangère en réseau, où le comité chargé de coordonner les positions multilatérales ne s'est réuni que trois fois entre 2018 et 2023, selon l'Institut Egmont.</p>
+<p>Le ministre des Affaires étrangères Maxime Prévot (Les Engagés) revendique un « réétalonnage » : fermeté sur les principes, réalisme sur le terrain, et une diplomatie bilatérale plus active pour sécuriser les approvisionnements et les retours de migrants.</p>
+
+<h2>Euroclear : 204 milliards d'euros et un face-à-face avec Moscou</h2>
+<p>Euroclear, dépositaire central installé à Bruxelles, détenait fin septembre 2026 environ 204 milliards d'euros d'actifs russes sanctionnés, sur quelque 210 milliards immobilisés dans toute l'UE [[ok]]. Depuis un règlement de décembre 2025, ils sont gelés sans limite de temps. Les bénéfices exceptionnels qu'ils génèrent sont déjà reversés presque entièrement à l'UE pour l'Ukraine.</p>
+<p>La question est de savoir si l'on touche au capital. En décembre 2025, Bart De Wever a bloqué le « prêt de réparation » qui aurait utilisé ces avoirs, faute de garanties juridiquement contraignantes ; l'UE s'est rabattue sur un prêt de 90 milliards d'euros financé par l'emprunt. Le 27 août 2026, la Suède, les Pays-Bas, l'Espagne et la Pologne ont relancé l'idée dans une lettre à la Commission [[ok]]. Pendant ce temps, la justice russe a condamné Euroclear à plus de 18 000 milliards de roubles, un jugement confirmé en appel en juillet, et Euroclear a provisionné 162 millions d'euros pour des litiges en Russie.</p>
+<div class="callout">
+  <p><b>Pourquoi la Belgique résiste.</b> Elle porterait seule le risque juridique : traité bilatéral d'investissement avec la Russie, immunité des États, représailles contre les actifs occidentaux encore bloqués en Russie. Elle redoute aussi qu'une saisie ébranle la confiance des banques centrales du Sud dans la place financière européenne. Sa ligne : pas de mobilisation du capital sans mutualisation contraignante du risque entre États membres. En cas de cessez-le-feu en Ukraine, ces avoirs deviendraient la principale monnaie d'échange : un enjeu de négociation dont la Belgique est la gardienne.</p>
+</div>
+
+<h2>Anvers, la pharmacie et les droits de douane</h2>
+<p>La Belgique compte parmi les économies les plus ouvertes du monde, et Anvers-Bruges, deuxième port d'Europe, en est le poumon. Le 25 novembre, l'administration américaine a proposé des droits de 15 % au total sur les biens européens au titre de la Section 301 [[nu]]. Ils ne sont pas en vigueur, mais visent directement la chimie, la pharmacie et la logistique, trois points forts belges. La Belgique est un des grands pôles biopharmaceutiques européens, avec des sites de production de vaccins et de médicaments qui exportent massivement vers les États-Unis. Voir <a href="{root}forces/economie-commerce/">Économie et commerce</a>.</p>
+<p>Le port est aussi la principale porte d'entrée de la cocaïne sud-américaine en Europe. Des magistrats anversois alertent sur le risque de « narco-État ». En 2026, l'Autorité nationale de sécurité a passé au crible 16 678 travailleurs portuaires ; environ 320 ont reçu un avis négatif [[nv]].</p>
+
+<h2>Énergie : Ormuz, Zeebrugge et l'île en mer du Nord</h2>
+<p>Sans ressources fossiles, la Belgique dépend des importations. Le terminal de GNL de Zeebrugge, exploité par Fluxys et dont le Qatar est un client de long terme, la relie directement au <a href="{root}forces/energie-detroits/">détroit d'Ormuz</a>, où transitent aujourd'hui moins de la moitié des flux pétroliers d'avant-guerre. L'Agence internationale de l'énergie estime à 60 milliards de m³ le gaz du Golfe perdu pour les marchés, et les stocks européens sont bas à l'entrée de l'hiver.</p>
+<p>Deux paris structurent la réponse. Le nucléaire, d'abord : après avoir voté sa sortie en 2003, l'État a conclu en 2025 avec Engie la prolongation de Doel 4 et Tihange 3 jusqu'en 2035. L'éolien en mer, ensuite : l'île Princesse-Élisabeth, construite par Elia à 45 km des côtes, doit raccorder 3,5 GW et servir de nœud vers le Royaume-Uni et le Danemark. Son coût a dérivé de plus d'un milliard d'euros [[nv]]. La Commission européenne juge par ailleurs le plan énergie-climat belge peu ambitieux, en partie parce que l'État fédéral et les Régions peinent à s'accorder.</p>
+
+<!--plate:noeuds-->
+
+<h2>Défense : le laboratoire de l'intégration européenne</h2>
+<p>Tombée à 0,97 % du PIB en 2014, la défense belge atteint 2 % en 2025 et 2026 [[ok]]. Au sommet de l'OTAN d'Ankara, en juillet, le ministre Theo Francken a annoncé que ce niveau serait maintenu jusqu'en 2029, avec une « feuille de route » vers 3,5 %. Il manque environ 1,5 point de PIB, selon Oxford Economics. C'est une fragilité politique : la revue de posture américaine lie la présence des troupes en Europe à l'effort de chaque allié. Voir <a href="{root}forces/nucleaire-armement/">Nucléaire et réarmement</a>.</p>
+<!--chart:defense-ue-->
+<p>La Belgique compense par l'intégration. Avec la France, le partenariat CaMo fusionne doctrine, matériel et formation : 382 blindés Griffon et 60 Jaguar, des sous-groupements belges insérés dans les brigades françaises. Avec les Pays-Bas, la marine est commandée depuis 1996 par un état-major commun ; un contrat de défense aérienne NASAMS de 3,1 milliards d'euros a été signé conjointement à Ankara. La Belgique commande aussi 11 F-35 supplémentaires, et 250 millions d'euros doivent adapter Anvers et Zeebrugge à l'accueil de renforts alliés : son meilleur argument est d'être le carrefour logistique de l'Alliance.</p>
+<p>Reste le non-dit : la base de Kleine-Brogel abriterait des bombes nucléaires américaines B61, ce que les autorités n'ont jamais confirmé officiellement. Le choix du F-35 a été largement dicté par cette mission. En novembre 2025, des survols de drones non identifiés au-dessus de bases militaires et d'aéroports ont rappelé l'exposition du pays à la guerre hybride.</p>
+
+<h2>Technologie et matières critiques</h2>
+<p>L'imec, à Louvain, est l'un des centres de recherche en microélectronique les plus avancés du monde. Il travaille avec ASML, TSMC, Intel et le japonais Rapidus sur les générations de puces de 2 nanomètres et au-delà. La rivalité sino-américaine met ce modèle de recherche ouverte sous pression, avec des contrôles accrus sur les chercheurs et les partenaires chinois. Voir <a href="{root}forces/technologie/">Technologie et IA</a>.</p>
+<p>Umicore s'est imposé dans le recyclage des métaux critiques, alors que la Chine domine le raffinage mondial et une large part de l'extraction de cuivre et de cobalt en RDC. La Belgique cherche à faire de cette expertise circulaire un levier diplomatique dans les pays producteurs, au premier rang desquels le Congo.</p>
+
+<h2>Grands Lacs, Gaza et droit international</h2>
+<p>La politique africaine belge illustre le passage au réalisme. Le Rwanda a rompu ses relations diplomatiques avec la Belgique le 17 mars 2025, l'accusant de prendre parti contre lui dans le conflit de l'est de la RDC. Après une première rencontre à Doha en juin 2025, les deux pays ont rétabli leurs relations le 22 septembre 2026, en marge de l'Assemblée générale de l'ONU [[ok]]. Maxime Prévot a précisé que la Belgique continuerait à défendre l'intégrité territoriale de la RDC. Voir <a href="{root}monde/afrique/">Afrique</a>.</p>
+<p>Au Proche-Orient, la Belgique se veut défenseure du droit international. En décembre 2025, elle a déposé une déclaration d'intervention dans l'affaire portée par l'Afrique du Sud contre Israël devant la Cour internationale de justice. En mars 2026, la cour d'appel de Bruxelles a jugé que l'État avait manqué à son obligation de prévention en ne bloquant pas certaines exportations d'armes et de biens à double usage vers Israël. La Belgique soutient la Cour pénale internationale et participe comme observatrice aux réunions du traité d'interdiction des armes nucléaires, tout en restant dans le partage nucléaire de l'OTAN : une ambivalence qu'elle assume.</p>
+
+<h2>Lecture géopolitique</h2>
+<p>La Belgique illustre une idée centrale de la géopolitique contemporaine : la puissance ne se mesure plus seulement en territoire ou en armées, mais en position dans les réseaux. Un dépositaire financier, un port, un centre de recherche, une base aérienne : chacun fait de ce petit pays une cible, un levier ou un otage. Sa vulnérabilité tient moins à sa taille qu'à son fédéralisme, qui ralentit les décisions au moment où les chocs s'accélèrent. Pour approfondir les notions, voir le module <a href="{root}apprendre/acteurs/">Acteurs</a> du cours.</p>
+
+<h2>À surveiller</h2>
+<div class="watch"><dl>
+  <dt>3 décembre</dt><dd>Réunion de la dernière chance sur le budget fédéral.</dd>
+  <dt>Décembre</dt><dd>Conseil européen : retour éventuel du « prêt de réparation » adossé aux avoirs russes.</dd>
+  <dt>Décembre-janvier</dt><dd>Conclusions de la revue de posture américaine en Europe.</dd>
+  <dt>Début 2027</dt><dd>Décision américaine sur les droits de la Section 301 et réponse de la Commission.</dd>
+</dl></div>
